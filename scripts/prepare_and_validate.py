@@ -1,5 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Validator, multi-surface image dispatch exporter, and dark-slate 1.14x normalizer.
+"""Validator, multi-surface image dispatch exporter, and cool-slate 1.14x normalizer.
+
+Aligned with the Wild Horse Effect reference sample:
+- 90-100s total duration (sample: 96s), 4 chapters
+- Chinese-only bold Songti/Serif subtitles (<=20 CJK chars/line)
+- `headline` (top golden-line) + `position` (`top`/`bottom`/`center`)
+- `keywords` highlight list (`[{ "text": "...", "color": "red"|"gold"|"blue"|"#RRGGBB" }]`)
+- NO English subtitle line, NO watermark, NO charts, NO progress bar
 
 Usage:
     python scripts/prepare_and_validate.py projects/<topic>
@@ -14,56 +21,72 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-import numpy as np
-from PIL import Image, ImageEnhance
-
 STUDIO_ROOT = Path(__file__).resolve().parent.parent
 OUT_W, OUT_H = 1920, 1080
-OVER_W, OVER_H = 2189, 1232  # 1.14x oversample for Ken Burns camera motion
+OVER_W, OVER_H = 2189, 1232  # 1.14x oversample for slow Ken Burns motion
 
-ALLOWED_DRAW_MODES = {
-    "亲自试",
-    "照着句子画",
-    "当场做一遍",
-    "并排比",
-    "摆到一张图上",
-    "只上字",
-}
-
-FIRST_5S_JARGON = [
-    "赔率", "偏心", "内耗", "噪音", "均值", "概率推演", "最大化者",
-    "期望值", "方差", "遍历性", "边际效应", "沉没成本",
-]
+ALLOWED_POSITIONS = {"top", "bottom", "center"}
+ALLOWED_HIGHLIGHT_COLORS = {"red", "gold", "blue", "white"}
+HEX_COLOR_RE = re.compile(r"^#[0-9a-fA-F]{6}$")
 
 FORBIDDEN_PROMPT_PHRASES = [
-    "70% empty background",
-    "huge uncluttered empty cream background",
     "gender swap",
     "feminine eyelashes",
     "mouth",
     "nose",
     "snout",
+    "eyebrows",
+    "pupils",
+    "watermark",
+    "cat logo",
+    "progress bar",
+    "data chart",
 ]
 
 
 def _cjk_len(text: str) -> int:
-    cleaned = re.sub(r"[，。！？；：、“”‘’（）《》\s\-\—\.…{}!]+", "", text or "")
+    cleaned = re.sub(r"[，。！？；：、“”‘’（）《》\s\-\—\.…{}!%]+", "", text or "")
     return len(cleaned)
 
 
-def validate_storyboard(script_data: dict[str, Any], min_sec: float = 60.0, max_sec: float = 260.0) -> dict[str, Any]:
+def _is_valid_color(color: Any) -> bool:
+    if not isinstance(color, str):
+        return False
+    c = color.strip().lower()
+    return c in ALLOWED_HIGHLIGHT_COLORS or bool(HEX_COLOR_RE.match(c))
+
+
+def validate_storyboard(
+    script_data: dict[str, Any],
+    min_sec: float = 90.0,
+    max_sec: float = 100.0,
+) -> dict[str, Any]:
     segments = script_data.get("segments", [])
     errors: list[str] = []
     warnings: list[str] = []
 
     if not segments:
         errors.append("script.json has no segments.")
-        return {"ok": False, "errors": errors, "warnings": warnings, "total_sec": 0.0}
+        return {
+            "ok": False,
+            "errors": errors,
+            "warnings": warnings,
+            "total_sec": 0.0,
+            "segment_count": 0,
+            "headline_count": 0,
+        }
+
+    chapters = script_data.get("chapters")
+    if chapters is not None:
+        if not isinstance(chapters, list) or len(chapters) != 4:
+            warnings.append(
+                f"Expected 4 chapters (引言/实验/寓言/启示), got {len(chapters) if isinstance(chapters, list) else type(chapters).__name__}."
+            )
 
     seen_ids: set[str] = set()
     seen_scenes: dict[str, str] = {}
     total_sec = 0.0
-    quiet_count = 0
+    headline_count = 0
 
     for idx, seg in enumerate(segments):
         sid = str(seg.get("id") or f"s{idx+1:02d}")
@@ -72,49 +95,98 @@ def validate_storyboard(script_data: dict[str, Any], min_sec: float = 60.0, max_
         seen_ids.add(sid)
 
         scene = str(seg.get("scene") or "").strip()
+        is_title_card = bool(seg.get("is_title_card") or scene in ("title_card", "outro_end"))
         if not scene:
             errors.append(f"Segment {sid} missing scene key.")
-        elif scene not in ("title_card", "outro_end") and not seg.get("reuse_scene"):
+        elif not is_title_card and not seg.get("reuse_scene"):
             if scene in seen_scenes and seg.get("prompt_params"):
-                warnings.append(f"Scene '{scene}' repeated at {sid} (first at {seen_scenes[scene]}); mark reuse_scene=true if intentional.")
+                warnings.append(
+                    f"Scene '{scene}' repeated at {sid} (first at {seen_scenes[scene]}); mark reuse_scene=true if intentional."
+                )
             seen_scenes[scene] = sid
 
-        dur = float(seg.get("duration_sec", 4.0))
-        gap = float(seg.get("gap", 0.3))
+        dur = float(seg.get("duration_sec", 3.0))
+        gap = float(seg.get("gap", 0.0))
         span_dur = dur + gap
-        if span_dur > 12.0:
-            errors.append(f"Segment {sid} duration {span_dur:.1f}s exceeds max 12.0s.")
+        if span_dur <= 0:
+            errors.append(f"Segment {sid} duration {span_dur:.1f}s must be > 0.")
+        elif span_dur > 10.0:
+            warnings.append(f"Segment {sid} duration {span_dur:.1f}s is unusually long (target ~3-3.5s, max 10s).")
 
-        draw_mode = str(seg.get("draw_mode") or "").strip()
-        if draw_mode not in ALLOWED_DRAW_MODES:
-            errors.append(f"Segment {sid} invalid draw_mode '{draw_mode}'. Must be one of {sorted(ALLOWED_DRAW_MODES)}.")
-        if draw_mode == "只上字":
-            quiet_count += 1
+        # Reject English subtitles / legacy overlays
+        if seg.get("en"):
+            warnings.append(f"Segment {sid} includes 'en' subtitle line; Wild Horse Effect style is Chinese-only.")
+        for legacy_key in ("badge", "citation", "data_viz"):
+            if seg.get(legacy_key):
+                warnings.append(f"Segment {sid} includes legacy '{legacy_key}'; sample style forbids charts/badges/citations.")
 
+        # Validate position & headline
+        pos = seg.get("position")
+        if pos is not None and pos not in ALLOWED_POSITIONS:
+            errors.append(f"Segment {sid} invalid position '{pos}'. Must be one of {sorted(ALLOWED_POSITIONS)}.")
+
+        if "headline" in seg:
+            hl = seg.get("headline")
+            if not isinstance(hl, str) and hl is not None:
+                errors.append(f"Segment {sid} 'headline' must be a string (empty for bottom narration).")
+            elif isinstance(hl, str) and hl.strip():
+                headline_count += 1
+                hl_len = _cjk_len(hl)
+                if hl_len > 20:
+                    errors.append(f"Segment {sid} headline length {hl_len} exceeds max 20 chars ('{hl}').")
+                if pos == "bottom":
+                    warnings.append(f"Segment {sid} has non-empty 'headline' but position='bottom'.")
+        elif pos == "top":
+            errors.append(f"Segment {sid} has position='top' but is missing required 'headline' field.")
+
+        # Validate Chinese narration line
         zh = str(seg.get("zh") or "").strip()
-        if not zh:
+        if not zh and not is_title_card:
             errors.append(f"Segment {sid} has empty zh subtitle.")
         zh_len = _cjk_len(zh)
-        if idx == 0 and zh_len > 15:
-            errors.append(f"Opening hook {sid} zh length {zh_len} exceeds max 15 chars ('{zh}').")
-        elif zh_len > 20:
+        if zh_len > 20:
             errors.append(f"Segment {sid} zh length {zh_len} exceeds max 20 chars ('{zh}').")
 
-        if total_sec < 5.0:
-            for bad_term in FIRST_5S_JARGON:
-                if bad_term in zh:
-                    errors.append(f"First-5s zero-jargon violation in {sid}: found '{bad_term}'.")
+        # Validate optional full-line sub_color override
+        sub_color = seg.get("sub_color")
+        if sub_color is not None and sub_color != "" and not _is_valid_color(sub_color):
+            errors.append(
+                f"Segment {sid} invalid sub_color '{sub_color}'. Use red/gold/blue/white or #RRGGBB."
+            )
+
+        # Validate keywords highlight list
+        if "keywords" in seg:
+            kws = seg.get("keywords")
+            if not isinstance(kws, list):
+                errors.append(f"Segment {sid} 'keywords' must be a list of {{text, color}} objects.")
+            else:
+                display_text = (seg.get("headline") if isinstance(seg.get("headline"), str) and seg.get("headline").strip() else zh)
+                for kw_idx, kw in enumerate(kws):
+                    if not isinstance(kw, dict):
+                        errors.append(f"Segment {sid} keywords[{kw_idx}] must be an object with 'text' and 'color'.")
+                        continue
+                    kw_text = kw.get("text")
+                    kw_color = kw.get("color")
+                    if not isinstance(kw_text, str) or not kw_text.strip():
+                        errors.append(f"Segment {sid} keywords[{kw_idx}] missing non-empty 'text'.")
+                    elif display_text and kw_text not in display_text:
+                        warnings.append(
+                            f"Segment {sid} keyword '{kw_text}' not found in displayed text '{display_text}'."
+                        )
+                    if not _is_valid_color(kw_color):
+                        errors.append(
+                            f"Segment {sid} keywords[{kw_idx}] invalid color '{kw_color}'. Use red/gold/blue/white or #RRGGBB."
+                        )
 
         total_sec += span_dur
 
     if total_sec < min_sec or total_sec > max_sec:
-        warnings.append(
-            f"Total duration {total_sec:.1f}s outside flexible 1-4 min target [{min_sec:.0f}s, {max_sec:.0f}s]."
+        errors.append(
+            f"Total duration {total_sec:.1f}s outside target range [{min_sec:.0f}s, {max_sec:.0f}s] (sample: 96s)."
         )
 
-    quiet_ratio = quiet_count / max(1, len(segments))
-    if quiet_ratio < 0.12:
-        warnings.append(f"'只上字' quiet ratio is {quiet_ratio:.0%}; recommended ~20% (1/5) for pacing breath.")
+    if headline_count < 6 or headline_count > 14:
+        warnings.append(f"Top headline count is {headline_count}; reference sample uses ~9-10 headlines.")
 
     return {
         "ok": len(errors) == 0,
@@ -122,10 +194,11 @@ def validate_storyboard(script_data: dict[str, Any], min_sec: float = 60.0, max_
         "warnings": warnings,
         "total_sec": round(total_sec, 2),
         "segment_count": len(segments),
+        "headline_count": headline_count,
     }
 
 
-def build_honey_badger_prompt(seg: dict[str, Any], spec: dict[str, Any]) -> str:
+def build_scene_prompt(seg: dict[str, Any], spec: dict[str, Any]) -> str:
     pp = seg.get("prompt_params") or {}
     action = str(pp.get("scene_action_and_location") or "").strip()
     if not action:
@@ -133,12 +206,19 @@ def build_honey_badger_prompt(seg: dict[str, Any], spec: dict[str, Any]) -> str:
     outfit = str(seg.get("outfit") or spec.get("default_outfit") or "").strip()
     emo = str(seg.get("emotion") or "neutral").strip()
     emo_cue = (spec.get("emotion_cues") or {}).get(emo, (spec.get("emotion_cues") or {}).get("neutral", ""))
-    tpl = spec.get("character_scene_template_16x9", "")
-    prompt = (
-        tpl.replace("[scene_action_and_location]", action)
-        .replace("[outfit]", outfit)
-        .replace("[emotion_cue]", emo_cue)
-    )
+
+    characters = seg.get("characters")
+    if isinstance(characters, list) and len(characters) == 0:
+        tpl = spec.get("empty_scene_template", "")
+        prompt = tpl.replace("[location/room]", action)
+    else:
+        tpl = spec.get("character_scene_template_16x9", "")
+        prompt = (
+            tpl.replace("[scene_action_and_location]", action)
+            .replace("[outfit]", outfit)
+            .replace("[emotion_cue]", emo_cue)
+        )
+
     for phrase in FORBIDDEN_PROMPT_PHRASES:
         if phrase in action.lower() or phrase in outfit.lower():
             raise ValueError(f"Forbidden phrase '{phrase}' detected in prompt params for segment {seg.get('id')}")
@@ -155,21 +235,23 @@ def export_image_dispatch_pack(ep_dir: Path, script_data: dict[str, Any]) -> dic
     seen_scenes: set[str] = set()
     for seg in script_data.get("segments", []):
         scene = str(seg.get("scene") or "").strip()
-        if not scene or scene in ("title_card", "outro_end") or seg.get("data_viz"):
+        if not scene or seg.get("is_title_card") or scene in ("title_card", "outro_end"):
             continue
         if scene in seen_scenes:
             continue
         seen_scenes.add(scene)
         if (images_dir / f"{scene}.png").exists():
             continue
-        prompt = build_honey_badger_prompt(seg, spec)
+        prompt = build_scene_prompt(seg, spec)
         if not prompt:
             continue
         missing_items.append({
             "id": seg.get("id"),
             "scene": scene,
+            "scene_type": seg.get("scene_type", ""),
             "target_file": f"{scene}.png",
             "emotion": seg.get("emotion", "neutral"),
+            "characters": seg.get("characters", []),
             "outfit": seg.get("outfit", spec.get("default_outfit", "")),
             "anchor_refs": [
                 str((STUDIO_ROOT / "refs" / "honey_badger_9x16.jpg").resolve()),
@@ -188,7 +270,6 @@ def export_image_dispatch_pack(ep_dir: Path, script_data: dict[str, Any]) -> dic
     manifest_path = dispatch_dir / "pack_manifest.json"
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Split across AGY, Gemini Web, Google Flow
     surfaces = [("surface_1_agy", 4), ("surface_2_gemini_web", 3), ("surface_3_google_flow", 3)]
     total_w = sum(w for _, w in surfaces)
     n = len(missing_items)
@@ -203,8 +284,7 @@ def export_image_dispatch_pack(ep_dir: Path, script_data: dict[str, Any]) -> dic
         lines = [f"# {name} ({len(chunk)} frames)\n"]
         for item in chunk:
             lines.append(
-                f"## {item['target_file']} (emotion={item['emotion']})\n"
-                f"Refs: honey_badger_9x16.jpg + honey_badger_emotions_2x3.jpg\n"
+                f"## {item['target_file']} (scene_type={item['scene_type']}, emotion={item['emotion']})\n"
                 f"Prompt:\n{item['prompt']}\n"
                 f"Negative:\n{item['negative_prompt']}\n\n"
             )
@@ -214,7 +294,10 @@ def export_image_dispatch_pack(ep_dir: Path, script_data: dict[str, Any]) -> dic
 
 
 def normalize_dark_slate_and_oversample(src: Path, dst_norm: Path, dst_img: Path) -> None:
-    """Apply cool dark-slate color discipline and 1.14x (2189x1232) oversample normalization."""
+    """Apply cool flat slate normalization (preserving pure crimson #c0272d) + 1.14x oversample."""
+    import numpy as np
+    from PIL import Image, ImageEnhance
+
     im = Image.open(src).convert("RGB")
     iw, ih = im.size
     scale = max(OVER_W / iw, OVER_H / ih)
@@ -223,13 +306,19 @@ def normalize_dark_slate_and_oversample(src: Path, dst_norm: Path, dst_img: Path
     cx, cy = (nw - OVER_W) // 2, (nh - OVER_H) // 2
     im = im.crop((cx, cy, cx + OVER_W, cy + OVER_H))
 
-    # Cool dark-slate webtoon tone lock: mild desaturation + subtle cool shadow shift
-    im = ImageEnhance.Color(im).enhance(0.90)
-    im = ImageEnhance.Brightness(im).enhance(0.95)
-    arr = np.asarray(im, dtype=np.float32)
-    arr[..., 0] = np.clip(arr[..., 0] * 0.97, 0, 255)
-    arr[..., 2] = np.clip(arr[..., 2] * 1.03, 0, 255)
-    norm_im = Image.fromarray(arr.astype(np.uint8))
+    arr_orig = np.asarray(im, dtype=np.float32)
+    # Protect pure crimson accents (#c0272d) from cool desaturation shift
+    red_dominance = arr_orig[..., 0] - np.maximum(arr_orig[..., 1], arr_orig[..., 2])
+    red_mask = np.clip((red_dominance - 45.0) / 40.0, 0.0, 1.0)[..., None]
+
+    im_cool = ImageEnhance.Color(im).enhance(0.90)
+    im_cool = ImageEnhance.Brightness(im_cool).enhance(0.96)
+    arr_cool = np.asarray(im_cool, dtype=np.float32)
+    arr_cool[..., 0] = np.clip(arr_cool[..., 0] * 0.97, 0, 255)
+    arr_cool[..., 2] = np.clip(arr_cool[..., 2] * 1.03, 0, 255)
+
+    arr_out = arr_cool * (1.0 - red_mask) + arr_orig * red_mask
+    norm_im = Image.fromarray(np.clip(arr_out, 0, 255).astype(np.uint8))
 
     dst_norm.parent.mkdir(parents=True, exist_ok=True)
     dst_img.parent.mkdir(parents=True, exist_ok=True)
@@ -256,9 +345,9 @@ def ingest_inbox(ep_dir: Path) -> list[str]:
 def main():
     ap = argparse.ArgumentParser(description="Validate storyboard, export image dispatch pack, and normalize inbox frames")
     ap.add_argument("project_dir", type=Path)
-    ap.add_argument("--ingest-inbox", action="store_true", help="Normalize assets/inbox/* to 1.14x dark-slate PNGs in images/")
-    ap.add_argument("--min-sec", type=float, default=60.0)
-    ap.add_argument("--max-sec", type=float, default=260.0)
+    ap.add_argument("--ingest-inbox", action="store_true", help="Normalize assets/inbox/* to 1.14x cool-slate PNGs in images/")
+    ap.add_argument("--min-sec", type=float, default=90.0)
+    ap.add_argument("--max-sec", type=float, default=100.0)
     args = ap.parse_args()
 
     ep_dir = args.project_dir.resolve()
@@ -268,11 +357,14 @@ def main():
 
     if args.ingest_inbox:
         done = ingest_inbox(ep_dir)
-        print(f"Ingested & normalized (1.14x dark-slate): {done}")
+        print(f"Ingested & normalized (1.14x cool-slate, red-protected): {done}")
 
     script_data = json.loads(script_path.read_text(encoding="utf-8"))
     val = validate_storyboard(script_data, min_sec=args.min_sec, max_sec=args.max_sec)
-    print(f"Validation: ok={val['ok']} | segments={val['segment_count']} | total_sec={val['total_sec']}s")
+    print(
+        f"Validation: ok={val['ok']} | segments={val['segment_count']} "
+        f"| headlines={val['headline_count']} | total_sec={val['total_sec']}s"
+    )
     for w in val["warnings"]:
         print(f"  [WARN] {w}")
     for e in val["errors"]:

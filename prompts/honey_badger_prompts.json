@@ -1,38 +1,151 @@
 {
-  "name": "Honey Badger Dark-Slate 2D Webtoon Style Spec",
-  "version": "2.0",
+  "name": "Wild Horse Effect Reference Style Spec (2D Flat Cool-Slate Webtoon)",
+  "version": "3.0",
+  "reference_sample": {
+    "title_zh": "野马效应",
+    "title_en": "WILD HORSE EFFECT",
+    "source": "抖音 @一只好奇喵 第31集（仅对齐影片本体，不含录屏浏览器与平台 UI）",
+    "duration_sec": 96,
+    "sentence_count": 31,
+    "headline_count": 10,
+    "avg_sec_per_line": "3.0-3.5s (opening 0-15s: ~6 lines, 1-2s each)",
+    "transition": "hard_cut"
+  },
   "default_resolution": "1920x1080",
   "default_fps": 30,
   "oversample_factor": 1.14,
   "oversample_resolution": "2189x1232",
   "palette": {
-    "bg_deep": "#0D1117",
-    "bg_slate": "#161D27",
-    "wall_slate": "#222D3C",
-    "ink": "#090B0F",
-    "taupe": "#84796F",
-    "pale_grey": "#CCD2D8",
-    "soft_white": "#E4E8EC",
-    "muted_grey": "#86919E",
-    "brass": "#BCA066",
-    "brass_light": "#DAC491",
-    "crimson": "#B04C42",
-    "paper": "#BABFC4"
+    "bg_deep": "#1b2430",
+    "bg_slate": "#1b2430",
+    "wall_slate": "#2a3442",
+    "pale_skin": "#d5d8dd",
+    "accent_red": "#c0272d",
+    "accent_red_glow": "#e63940",
+    "ink": "#0e131a",
+    "soft_white": "#edf0f4",
+    "muted_grey": "#8b97a6",
+    "shadow_cool": "#141b24",
+    "hoodie_grey": "#5c6673",
+    "suit_white": "#d9dde2",
+    "coat_white": "#cfd5dc",
+    "bull_black": "#171c22",
+    "horse_grey": "#b8bec6",
+    "mane_dark": "#232932",
+    "wood_dark": "#36302d",
+    "gold_title": "#e2be76",
+    "gold_glow": "#d9a441",
+    "ice_blue": "#8dc3f0"
   },
-  "character_rule": "Single recurring anthropomorphic honey badger lead across the entire film: NEVER change gender or facial structure; ONLY change [outfit] when the era or scene requires it.",
-  "style_core": "2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue #161D27, charcoal #0D1117, dusty taupe #84796F, pale grey #CCD2D8), soft subtle cel shading, dim flat lighting, eerie minimalist mood",
-  "character_honey_badger_9x16": "An eerie minimalist anthropomorphic honey badger character standing upright and straight facing forward, arms relaxed at sides, three-quarter portrait. Compact, stocky honey badger build with very small, low, rounded ears set close to the sides of the head. Wearing a muted dark charcoal utility jacket with two chest flap pockets over a dark charcoal t-shirt, paired with dark slate grey trousers. Iconic honey badger two-tone fur pattern covering the head, neck, and upper shoulders: a pale grey and dusty taupe dorsal mantle running across the crown of the head and down the outer shoulders, sharply separated from the dark charcoal-black neck, face border, and lower fur. Pale greyish hands with blunt, slightly dark claws hanging relaxed at the sides. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black horizontal oval hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils). Set against a flat dark navy slate wall background with a simple muted grey-brown horizontal baseboard. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette, soft subtle cel shading, dim flat lighting, eerie minimalist mood --ar 9:16",
-  "character_scene_template_16x9": "[scene_action_and_location]. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing [outfit], pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. [emotion_cue]. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels.",
-  "default_outfit": "muted dark charcoal utility jacket with two chest flap pockets over a dark charcoal t-shirt and dark slate grey trousers",
+  "color_rule": "Strictly low-saturation cool slate blue-grey palette across the entire frame (#1b2430 background, #2a3442 walls, #d5d8dd pale grey skin). The ONLY high-saturation color permitted is pure crimson red (~#c0272d): matador red cape/cloth, red rope, red dot, red pocket square, and glowing red eyes when enraged (e.g., black bull). Do NOT introduce other saturated colors.",
+  "character_rule": "All human/humanoid characters share the exact same blank featureless style: pale grey skin (#d5d8dd), completely smooth flat face with ONLY two solid black hollow eyes (strictly NO nose, NO mouth, NO eyebrows, NO pupils, NO sclera). Flat desaturated clothing colors (grey hoodie, white suit, white lab coat). Never change gender or facial structure of the protagonist.",
+  "style_core": "2D flat digital illustration webtoon style, clean dark ink outlines, cool desaturated slate blue-grey palette (background #1b2430, walls #2a3442, pale grey skin #d5d8dd), minimal subtle cel shading, dim flat overcast lighting, moody minimalist psychological fable atmosphere. Pure crimson red (#c0272d) is the ONLY high-saturation accent color.",
+  "default_outfit": "desaturated grey pullover hoodie with dark slate trousers",
+  "characters": {
+    "protagonist": "Young man in a flat desaturated grey pullover hoodie and dark slate trousers, pale grey skin (#d5d8dd), completely blank featureless face with ONLY two solid black hollow eyes (no nose, no mouth, no eyebrows, no pupils)",
+    "matador": "Old matador wearing a desaturated white suit (#d9dde2) with subtle dark seams, a horned mask, and holding or draping a vivid pure crimson red cape/cloth (#c0272d), pale grey blank face with ONLY two solid black hollow eyes",
+    "bull": "Large powerful black bull (#171c22) with sharp pale white horns, muscular flat cel-shaded silhouette, glowing crimson red eyes (#c0272d / #e63940) when enraged",
+    "wild_horse": "Lean pale ash-grey wild horse (#b8bec6) with dark charcoal flowing mane and tail (#232932), clean dark ink outlines, flat desaturated shading",
+    "bat": "Small dark charcoal-black bat silhouette with angular folded or spread wings, tiny crimson bite mark dot (#c0272d) only on the wound",
+    "psychologist": "Psychologist in a flat desaturated white lab coat (#cfd5dc) holding a plain clipboard, pale grey blank featureless face with ONLY two solid black hollow eyes (no nose, no mouth, no eyebrows, no pupils)",
+    "provoker": "The provoker wearing a crisp desaturated white suit (#d9dde2) with a vivid pure crimson red pocket square (#c0272d), pale grey blank featureless face with ONLY two solid black hollow eyes (no nose, no mouth, no eyebrows, no pupils)"
+  },
   "emotion_cues": {
-    "neutral": "upright straight posture, standard horizontal oval hollow black eyes",
-    "angry": "head slightly lowered forward, shoulders tensed, black hollow eyes narrowed and slanted sharply downward toward the center",
-    "sad": "head bowed slightly, shoulders visibly slumped downward, black hollow eyes drooping downward at the outer corners",
-    "surprised": "head pulled slightly back, shoulders subtly raised, black hollow eyes widened into larger rounder ovals",
-    "confused": "head tilted clearly to the right, one shoulder slightly shrugged, asymmetrical hollow black eyes with one slightly narrower than the other",
-    "scared": "hunched defensive posture with head tucked slightly into the collar, hollow black eyes shrunk smaller and closer together, tiny muted dark-ink stress lines beside the head"
+    "neutral": "upright calm posture, standard horizontal oval solid black hollow eyes",
+    "angry": "head slightly lowered, shoulders tensed forward, solid black hollow eyes narrowed and slanted sharply downward; optional glowing crimson red eye tint (#c0272d) via canvas_fx",
+    "sad": "head bowed, shoulders slumped heavily, hollow black eyes drooping softly downward",
+    "surprised": "head pulled slightly back, shoulders subtly raised, hollow black eyes widened into rounder ovals",
+    "confused": "head tilted gently to one side, one shoulder subtly lifted, slightly asymmetrical hollow black eyes",
+    "scared": "hunched defensive posture, hollow black eyes slightly smaller and closer together",
+    "smug": "relaxed composed upright posture, slight head tilt, calm flat hollow black eyes contrasting against an enraged opponent"
   },
-  "empty_scene_template": "Empty [location/room] viewed straight-on, no characters, dark navy slate walls with simple baseboards, 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, muted grey-brown, dusty taupe, pale grey), soft subtle cel shading, dim flat eerie minimalist lighting --ar 16:9",
-  "prop_template": "Isolated [object(s)] on a solid flat dark navy slate background, no text, 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (pale grey, dusty taupe, charcoal), soft subtle cel shading, eerie minimalist style --ar 1:1",
-  "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, anime sparkles, realistic, 3D render, vibrant colors, neon, warm sunlight, dramatic shadows, messy sketch lines, text, Chinese characters, numbers, labels, watermark"
+  "scene_templates": {
+    "bullring_night": "Nighttime circular bullfighting arena with tiered cold dark slate stone bleachers, weathered dark wooden barrier fences, and heavy wooden gate door, dim flat moonlight overcast lighting, background #1b2430 and walls #2a3442, clean dark ink outlines, flat 2D cel shading, ONLY crimson red (#c0272d) allowed on the matador's cloth or bull's glowing red eyes, NO text, NO watermark --ar 16:9",
+    "lab_office": "Minimalist cold slate-grey psychology laboratory and office interior, flat wall #2a3442, simple desk, stopwatch or observation clipboard, dim flat ceiling lighting, background #1b2430, clean dark ink outlines, flat 2D cel shading, low-saturation cool tones, NO text, NO labels, NO watermark --ar 16:9",
+    "night_steppe": "Vast dark nighttime grassland steppe wilderness under an overcast slate sky (#1b2430), low rolling desaturated hills and flat silhouettes of dry grass blades, dim flat lighting, clean dark ink outlines, flat 2D illustration style, NO text, NO watermark --ar 16:9",
+    "indoor_room": "Quiet minimalist indoor room with flat cool slate-grey walls (#2a3442), simple dark baseboard, minimal furniture silhouette (table/chair/door), dim flat lighting, eerie calm mood, background #1b2430, clean dark ink outlines, flat 2D cel shading, NO text, NO watermark --ar 16:9"
+  },
+  "character_scene_template_16x9": "[scene_action_and_location]. Featuring flat 2D minimalist characters with pale grey skin (#d5d8dd) and completely blank featureless faces containing ONLY two solid black hollow eyes (strictly no nose, no mouth, no eyebrows, no pupils, no sclera), wearing [outfit]. [emotion_cue]. 2D flat digital illustration webtoon style, clean dark ink outlines, low-saturation cool slate blue-grey palette (background #1b2430, wall #2a3442, pale skin #d5d8dd), subtle minimal cel shading, dim flat lighting, calm moody fable atmosphere. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+  "empty_scene_template": "Empty [location/room] viewed straight-on, no characters, flat cold slate walls (#2a3442) and deep slate background (#1b2430), dim flat overcast lighting, 2D flat digital illustration webtoon style, clean dark ink outlines, low-saturation cool palette, subtle minimal cel shading, NO text, NO watermark --ar 16:9",
+  "prop_template": "Isolated [object(s)] on a solid flat dark slate background (#1b2430), 2D flat digital illustration webtoon style, clean dark ink outlines, low-saturation cool grey palette (pure crimson red #c0272d ONLY if the prop is a red cloth, red rope, or red dot), minimal cel shading, NO text, NO watermark --ar 1:1",
+  "typography": {
+    "mode": "chinese_only",
+    "bilingual_subtitles": false,
+    "eyebrow_enabled": false,
+    "watermark_enabled": false,
+    "data_charts_enabled": false,
+    "progress_bar_enabled": false,
+    "font_family_zh": "\"Songti SC\", \"Noto Serif SC\", \"Source Han Serif SC\", \"SimSun\", serif",
+    "font_weight": 700,
+    "top_headline": {
+      "size_px": 68,
+      "size_range_px": [64, 72],
+      "position": "top_center",
+      "y_px": 148,
+      "base_color": "#edf0f4",
+      "stroke_color": "#0e131a",
+      "stroke_width": 5,
+      "shadow": true
+    },
+    "bottom_subtitle": {
+      "size_px": 42,
+      "size_range_px": [40, 44],
+      "position": "bottom_center",
+      "y_px": 956,
+      "base_color": "#edf0f4",
+      "stroke_color": "#0e131a",
+      "stroke_width": 5,
+      "shadow": true
+    },
+    "highlight_colors": {
+      "red": "#c0272d",
+      "gold": "#e2be76",
+      "blue": "#8dc3f0"
+    },
+    "title_card": {
+      "zh_font": "bold serif (Songti SC / Noto Serif SC / SimSun)",
+      "zh_size_px": 96,
+      "zh_color": "#e2be76",
+      "zh_glow": "warm gold glow (#d9a441)",
+      "en_font": "serif uppercase, wide letter spacing",
+      "en_size_px": 26,
+      "en_letter_spacing_px": 10,
+      "en_color": "#d5d8dd",
+      "tagline_size_px": 28,
+      "appear_at_sec": [15, 94]
+    }
+  },
+  "camera": {
+    "style": "still_frame_slow_ken_burns",
+    "push_zoom_range": [1.0, 1.10],
+    "typical_push": "1.0 -> 1.06-1.10",
+    "shot_duration_sec": [3, 4],
+    "transition": "hard_cut",
+    "rules": [
+      "Emotional close-ups use slower zoom-in (e.g., 1.0 -> 1.06).",
+      "Wide establishing scenes (bullring, steppe) use slow horizontal pan.",
+      "Key dramatic actions hold still briefly with a gentle micro push.",
+      "Strictly NO fancy transitions, NO dust particles, NO paper scraps, NO heavy vignette, NO camera shake."
+    ]
+  },
+  "narrative": {
+    "duration_range_sec": [90, 100],
+    "sample_duration_sec": 96,
+    "sentence_count_target": 31,
+    "max_chars_per_line": 20,
+    "avg_sec_per_line": [3.0, 3.5],
+    "opening_15s": "Approximately 6 punchy lines (1-2s each) leading straight into the 0:15 title card.",
+    "headline_ratio": "~10 top golden-line headlines out of ~31 lines; remaining lines use bottom narration subtitles.",
+    "title_card_timing": {
+      "intro_sec": 15,
+      "outro_callback_sec": 94
+    },
+    "chapters": [
+      { "index": 1, "name": "引言", "start_sec": 0, "end_sec": 19, "role": "斗牛士与红布反常识提问 → 0:15 片名卡" },
+      { "index": 2, "name": "实验", "start_sec": 19, "end_sec": 34, "role": "2011年丹森挑衅实验 → 20分钟自控力下降、攻击性+24% → 顶部金句收束" },
+      { "index": 3, "name": "寓言", "start_sec": 34, "end_sec": 79, "role": "蝙蝠与野马寓言 → 情绪失控代价与激怒者博弈" },
+      { "index": 4, "name": "启示", "start_sec": 79, "end_sec": 96, "role": "放下红布止损 → 全红/淡蓝金句 → 1:34 片尾片名卡回扣" }
+    ]
+  },
+  "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, human nose, mouth, lips, teeth, eyebrows, pupils, sclera, realistic, 3D render, anime sparkles, multiple saturated colors, neon, warm sunlight, dramatic rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
 }

@@ -1,44 +1,91 @@
 {
   "studio": "HONEY-BADGER-STUDIO",
+  "preset": "wild_horse_effect",
   "export_dir_windows": "F:\\完整影片-CH",
   "resolution": [1920, 1080],
   "fps": 30,
-  "duration_range_sec": [60, 260],
-  "safe_zone": { "x0": 240, "x1": 1680, "y0": 170, "y1": 790 },
+  "duration_range_sec": [90, 100],
+  "sample_duration_sec": 96,
+  "safe_zone": { "x0": 120, "x1": 1800, "y0": 90, "y1": 990 },
   "subtitles": {
-    "zh_font": "msyhbd",
-    "zh_size": 48,
-    "zh_y": 914,
-    "en_font": "georgia",
-    "en_size": 34,
-    "en_y": 984,
-    "max_sec_width": 1360
+    "mode": "zh_only",
+    "en_enabled": false,
+    "zh_font": "Songti SC, Noto Serif SC, SimSun, serif",
+    "zh_weight": 700,
+    "zh_size": 42,
+    "zh_y": 956,
+    "max_width": 1680,
+    "stroke_color": "#0e131a",
+    "stroke_width": 5,
+    "shadow": 0.72,
+    "base_color": "#edf0f4",
+    "headline": {
+      "font": "Songti SC, Noto Serif SC, SimSun, serif",
+      "weight": 700,
+      "size": 68,
+      "y": 148,
+      "max_width": 1680,
+      "stroke_color": "#0e131a",
+      "stroke_width": 5.5,
+      "shadow": 0.78
+    },
+    "highlight_colors": {
+      "red": "#c0272d",
+      "gold": "#e2be76",
+      "blue": "#8dc3f0"
+    }
+  },
+  "title_card": {
+    "zh_font": "serif",
+    "zh_weight": 700,
+    "zh_size": 96,
+    "zh_color": "#e6c37a",
+    "glow_color": "#d9a441",
+    "glow_blur": 32,
+    "en_font": "latinm",
+    "en_size": 26,
+    "en_track": 10,
+    "en_color": "#d5d8dd",
+    "tagline_size": 28,
+    "tagline_color": "#d5d8dd",
+    "intro_sec": 15,
+    "outro_callback_sec": 94
   },
   "watermark": {
-    "mode": "cat_only",
-    "eyebrow_enabled": false,
-    "top_label": "猫知大赏 · Vibe Catpedia",
-    "br_label": "猫知大赏"
+    "enabled": false,
+    "mode": "none",
+    "eyebrow_enabled": false
+  },
+  "progress_bar": {
+    "enabled": false
+  },
+  "data_charts": {
+    "enabled": false
   },
   "styles": [
     {
-      "id": "dark_slate_webtoon",
-      "name": "冷灰暗黑条漫 × 黑金无框图表",
+      "id": "wild_horse_flat_slate",
+      "name": "《野马效应》同款冷灰蓝平涂 2D 条漫（唯一正红点缀）",
       "palette": {
-        "bg": "#0D1117",
-        "bg_slate": "#161D27",
-        "wall_slate": "#222D3C",
-        "ink": "#090B0F",
-        "taupe": "#84796F",
-        "pale_grey": "#CCD2D8",
-        "soft_white": "#E4E8EC",
-        "muted_grey": "#86919E",
-        "brass": "#BCA066",
-        "brass_light": "#DAC491",
-        "crimson": "#B04C42",
-        "paper": "#BABFC4"
+        "bg": "#1b2430",
+        "bg_slate": "#1b2430",
+        "wall_slate": "#2a3442",
+        "pale_skin": "#d5d8dd",
+        "ink": "#0e131a",
+        "soft_white": "#edf0f4",
+        "muted_grey": "#8b97a6",
+        "accent_red": "#c0272d",
+        "gold": "#e2be76",
+        "gold_glow": "#d9a441",
+        "ice_blue": "#8dc3f0"
       },
-      "look": { "bloom": 0.20, "grain": 0.035, "vignette": 0.50 }
+      "look": {
+        "bloom": 0.0,
+        "grain": 0.0,
+        "vignette": 0.0,
+        "dust": false,
+        "paper_scraps": false
+      }
     }
   ]
 }

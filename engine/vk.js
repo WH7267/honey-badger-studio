@@ -60,22 +60,21 @@
     return '#' + [0, 1, 2].map(i => Math.round(lerp(a[i], b[i], clamp(k))).toString(16).padStart(2, '0')).join('');
   };
 
-  /* Font isolation: Chinese uses Microsoft YaHei (msyhbd/msyh) + Noto Sans SC fallback;
-   * English subtitles use Georgia + Lora fallback; pure numbers/Latin use Bahnschrift + JetBrains Mono. */
-  const SANS_ZH_STACK = '"Microsoft YaHei", "VK Sans", "Noto Sans SC", "Source Han Sans SC", sans-serif';
-  const SERIF_ZH_STACK = '"VK Serif", "Noto Serif SC", "Microsoft YaHei", serif';
-  const GEORGIA_STACK = '"Georgia", "VK Lora", "Lora", "Times New Roman", ' + SERIF_ZH_STACK;
-  const LATIN_STACK = '"VK Latin", "Cormorant Garamond", "Georgia", ' + SERIF_ZH_STACK;
-  const NUM_STACK = '"Bahnschrift", "VK Mono", "JetBrains Mono", "Consolas", monospace';
+  /* Font isolation: ALL titles and subtitles use bold Chinese Serif (Songti SC / Noto Serif SC / SimSun). */
+  const SERIF_ZH_STACK = '"Songti SC", "VK Serif", "Noto Serif SC", "Source Han Serif SC", "SimSun", "STSong", serif';
+  const SANS_ZH_STACK = SERIF_ZH_STACK;
+  const GEORGIA_STACK = '"VK Latin", "Cormorant Garamond", "Georgia", "Times New Roman", ' + SERIF_ZH_STACK;
+  const LATIN_STACK = '"VK Latin", "Cormorant Garamond", "Georgia", "Times New Roman", ' + SERIF_ZH_STACK;
+  const NUM_STACK = '"VK Latin", "Georgia", "Times New Roman", "VK Mono", monospace';
 
   const FONTS = {
-    zhb:     ['700', SANS_ZH_STACK],
-    zhr:     ['400', SANS_ZH_STACK],
+    zhb:     ['700', SERIF_ZH_STACK],
+    zhr:     ['400', SERIF_ZH_STACK],
     sans:    ['700', SANS_ZH_STACK],
-    sansm:   ['500', SANS_ZH_STACK],
+    sansm:   ['600', SANS_ZH_STACK],
     sansr:   ['400', SANS_ZH_STACK],
     serif:   ['700', SERIF_ZH_STACK],
-    serifm:  ['500', SERIF_ZH_STACK],
+    serifm:  ['600', SERIF_ZH_STACK],
     serifr:  ['400', SERIF_ZH_STACK],
     georgia: ['400', GEORGIA_STACK],
     georgiab:['700', GEORGIA_STACK],
@@ -100,7 +99,7 @@
       this.w = W;
       this.h = H;
       this.t = 0;
-      this.look = { bg: 'dark_slate', bgo: {}, bloom: 0.2, grain: 0.035, under: null, post: null };
+      this.look = { bg: 'dark_slate', bgo: {}, bloom: 0.0, grain: 0.0, under: null, post: null };
     }
 
     g(o, fn) {
@@ -321,60 +320,26 @@
     }
   }
 
-  function vignette(x, k) {
-    const g = x.createRadialGradient(W / 2, H / 2, H * 0.44, W / 2, H / 2, W * 0.72);
-    g.addColorStop(0, 'rgba(8,11,16,0)');
-    g.addColorStop(1, `rgba(8,11,16,${k})`);
-    x.fillStyle = g;
-    x.fillRect(0, 0, W, H);
-  }
+  function vignette() {}
 
   const BG = {
-    dark_slate(x, t, o = {}) {
-      const gr = x.createLinearGradient(0, 0, 0, H);
-      gr.addColorStop(0, '#121821');
-      gr.addColorStop(0.75, '#1C2430');
-      gr.addColorStop(1, '#0F141B');
-      x.fillStyle = gr;
+    dark_slate(x) {
+      x.fillStyle = '#1b2430';
       x.fillRect(0, 0, W, H);
-      x.save();
-      x.strokeStyle = 'rgba(26,34,46,0.52)';
-      x.lineWidth = 2;
-      for (const px of [240, 620, 1300, 1680]) {
-        x.beginPath(); x.moveTo(px, 0); x.lineTo(px, 815); x.stroke();
-      }
-      const pool = x.createRadialGradient(W / 2, H * 0.14, 0, W / 2, H * 0.14, 720);
-      pool.addColorStop(0, 'rgba(155,175,198,0.10)');
-      pool.addColorStop(1, 'rgba(155,175,198,0)');
-      x.fillStyle = pool;
-      x.fillRect(0, 0, W, H);
-      x.fillStyle = '#0F141B';
-      x.fillRect(0, 815, W, H - 815);
-      x.fillStyle = '#1A222E';
-      x.fillRect(0, 796, W, 20);
-      x.strokeStyle = 'rgba(45,57,74,0.78)';
-      x.beginPath(); x.moveTo(0, 796); x.lineTo(W, 796); x.stroke();
-      x.restore();
-      vignette(x, o.vignette == null ? 0.50 : o.vignette);
+      x.fillStyle = '#2a3442';
+      x.fillRect(0, 0, W, 760);
+      x.fillStyle = '#1b2430';
+      x.fillRect(0, 760, W, H - 760);
     },
     flat(x, t, o = {}) {
-      x.fillStyle = o.color || '#0D1117';
+      x.fillStyle = o.color || '#1b2430';
       x.fillRect(0, 0, W, H);
     },
   };
 
-  /* Preload Cat Watermark Logo */
-  const _logoImg = new Image();
-  let _logoDone = false;
-  const _logoReady = new Promise(resolve => {
-    const fin = () => { _logoDone = true; resolve(); };
-    const onOk = () => (_logoImg.decode ? _logoImg.decode().then(fin, fin) : fin());
-    _logoImg.onload = onOk;
-    _logoImg.onerror = fin;
-    _logoImg.src = '/engine/brand/cat_logo.png';
-    if (_logoImg.complete) onOk();
-  });
-  const brandLogo = () => (_logoDone && _logoImg.naturalWidth > 0 ? _logoImg : null);
+  /* Cat watermark logo is strictly disabled for the Wild Horse Effect style. */
+  const _logoReady = Promise.resolve();
+  const brandLogo = () => null;
 
   function loadJsonSync(url) {
     try {
@@ -434,7 +399,7 @@
       t = Math.max(0, Math.min(spec.dur, t));
       fr.t = t;
       fr.frame = Math.round(t * fps);
-      fr.look = { bg: 'dark_slate', bgo: {}, bloom: 0.20, grain: 0.035, under: null, post: null };
+      fr.look = { bg: 'dark_slate', bgo: {}, bloom: 0.0, grain: 0.0, under: null, post: null };
       const L = F.L, lx = L.getContext('2d');
       lx.setTransform(1, 0, 0, 1, 0, 0);
       lx.clearRect(0, 0, W, H);
@@ -449,7 +414,7 @@
       if (fr.look.under) { out.save(); fr.look.under(out, t); out.restore(); }
       out.drawImage(L, 0, 0);
 
-      const bloom = fr.look.bloom == null ? 0.2 : fr.look.bloom;
+      const bloom = fr.look.bloom == null ? 0.0 : fr.look.bloom;
       if (bloom > 0.01) {
         sx.clearRect(0, 0, small.width, small.height);
         sx.drawImage(L, 0, 0, small.width, small.height);
@@ -461,7 +426,7 @@
         out.restore();
       }
       if (fr.look.post) { out.save(); fr.look.post(out, t); out.restore(); }
-      const gr = fr.look.grain == null ? 0.035 : fr.look.grain;
+      const gr = fr.look.grain == null ? 0.0 : fr.look.grain;
       if (gr > 0) {
         out.save();
         out.globalCompositeOperation = 'overlay';

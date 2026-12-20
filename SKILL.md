@@ -1,69 +1,74 @@
 ---
 name: honey-badger-studio
 description: >
-  Honey Badger Studio 融合工作流：冷灰暗黑拟人蜜獾 2D 条漫 + 黑金无框数据图表 + 0 额度 Canvas 2D 30 秒线框运镜预演与 AI 插画精渲双模式 + Google Flow/Gemini 批量生图冷灰 1.14x 归一化 + 本地分块增量渲染（--only）与 Modal 云端切片并发 + qa.py 质检归档至 F:\完整影片-CH。
+  Honey Badger Studio 统一工作流（对齐《野马效应》样本规范）：冷灰蓝平涂 2D 条漫（#1b2430/#2a3442/#d5d8dd + 唯一正红 #c0272d）+ 无五官空白脸角色 + 中文单语粗宋体字幕（顶部 68px 金句 + 底部 42px 旁白 + 关键词高亮）+ 无英文行/无水印/无图表/无进度条 + 4 章 90–100s 结构 + 慢速 Ken Burns 硬切运镜 + 0 额度线框预演与 AI 精渲双模式。
 ---
 
-# Honey Badger Studio · 统一 6 步单兵工作流
+# Honey Badger Studio · 《野马效应》同款制作工作流
 
 ## 一、核心规则速览
-1. **双模式运镜引擎**：`images/<scene>.png` 缺失时自动渲染 **Canvas 2D 冷灰构图线框 + 蜜獾占位轮廓 + 真实 Ken Burns 推拉摇移 + 字幕 + 黑金图表**（0 额度预演）；放入归一化 PNG 后同一份 `script.json` 自动切换为 AI 插画精渲 + `20%–25%` Canvas 2D 轻特效（如眼睛泛红 `eye_glow_red`）。
-2. **黄金 8 秒 & 零行话**：前 `0–3s` 单焦点动作 + 首句 `≤15 字` 大白话反常识提问；前 `5s` 零专业行话；约 `8.5s`（第 4 小节）落 `title_card`（`gap: 0.65s`）。
-3. **节奏与视觉防呆**：总时长 `60–260s`（1–4 分钟，灵活讲清故事）；单句 `≤20 字`；每 `2.5s` 必有微动效/推拉/移位/变色（严禁跨 `≥3` 句或 `≥15s` 共用静态多框字卡）；约 `1/5` 句子留白静止消化；片尾 `outro_end` 金句收束留白 `3–4s` 缓黑并回扣主题封面。
-4. **“四不准”与 90%/10% 润色权**：不跳因果、不混喻体/错角色、不违常识、不写缩写错标点；对用户提供的原始大纲/金句保留 `90%` 主干原貌，允许 `10%` 句式与开场节奏润色。
-5. **唯一水印与字幕**：仅有 `VKit.watermark()`（左上 `30px` 猫标 + 右下 `46px` 半透明角标，无 `eyebrow`）；上方中文 `48px`（`msyhbd`）+ 下方英文 `34px`（`Georgia`），超 `1360px` 自动缩尺避让右下猫标。
+1. **画幅与纯净画面**：`1920×1080 @ 30fps`，中文旁白 + **中文单语字幕**；**无英文字幕行、无 `eyebrow` 标签、无猫标/水印、无 `badge`/`citation`、无数据图表、无进度条**。
+2. **视觉与色彩铁律**：2D 平涂数字插画/条漫，干净深色墨线描边，少量赛璐璐阴影，昏暗平光；深冷灰蓝调（背景 `#1b2430`、墙面 `#2a3442`、苍白肤色 `#d5d8dd`）；**全片唯一高饱和色为正红（`#c0272d`）**（红披风/红布、红绳、红点、红方巾、愤怒红眼）。
+3. **空白脸角色与场景锁**：
+   - 所有角色均为苍白灰皮肤、无鼻无嘴无眉的空白脸，只有两只纯黑空洞眼；服装平涂低饱和（灰卫衣、白西装、白大褂），主角不改性别。
+   - 角色：灰卫衣年轻男子（主角）、白西装带角面具老斗牛士、黑公牛（白角，怒时红眼发光）、灰白野马（深色鬃）、蝙蝠、白大褂心理学家、白西装红方巾“激怒者”。
+   - 场景：夜间斗牛场（阶梯看台、木栏、木门）、冷灰实验室/办公室、暗夜草原荒野、室内房间。
+4. **字体、高亮与片名卡**：
+   - 中文衬线粗体（`Songti SC` / `Noto Serif SC` / `SimSun`）。
+   - **顶部金句**：`64–72px`（默认 `68px`）白字 + 关键词红/金/蓝高亮（收束句可全红或淡蓝），居中置顶（全片约 `10` 句）。
+   - **底部旁白字幕**：`40–44px`（默认 `42px`）白字 + 关键词红/金高亮，居中置底，暗色描边 + 阴影。
+   - **片名卡**：金色衬线大字（带暖色光晕）+ 宽字距英文副标题；片头 `0:15` 出现一次，片尾 `1:34` 回扣一次。
+5. **4 章结构与节奏**：
+   - 总时长 `90–100s`（参考样本 `96s`）：第1章 引言 `0:00–0:19`、第2章 实验 `0:19–0:34`、第3章 寓言 `0:34–1:19`、第4章 启示 `1:19–1:36`。
+   - 全片约 `31` 句，平均 `3–3.5s/句`（前 `15s` 约 `6` 句、`1–2s/句`），单句 `≤20 字`，硬切转场。
+6. **克制运镜**：
+   - 静帧 + 慢速 Ken Burns 推拉摇移（缓推 `1.0→1.06–1.10`、缓拉、缓慢横移）；每镜 `3–4s` 硬切；情绪镜头更慢推近；大场景缓慢横移；关键动作定格 + 轻推。
+   - **无花哨转场、无粒子尘埃（dust）、无纸屑（paperScraps）、无厚暗角（vignette）、无剧烈抖动**。
 
 ---
 
-## 二、6 步制作 SOP（带断点续跑与人工确认门）
+## 二、6 步制作 SOP
 
-### Step 1 · 建工程与考据（0 生图）
+### Step 1 · 建工程与脚本编排（0 生图）
 ```powershell
-python scripts/new_project.py "<中文主题>" "<english_slug>" --en-title "<English Title>"
+python scripts/new_project.py "<中文主题>" "<english_slug>" --en-title "<ENGLISH TITLE>"
 ```
-1. 填写 `projects/<topic>/facts.md`（`90%+` 真实度考据 + 文献出处供 `K.citation` 上屏 + 5 段式大纲）。
-2. 填写 `projects/<topic>/storyboard.md`（7 列分镜表，遮住字幕只看第 4 列“屏上是什么在干什么”也能看懂全片；每句必选 6 种画法之一：`亲自试` / `照着句子画` / `当场做一遍` / `并排比` / `摆到一张图上` / `只上字`）。
-3. 编辑 `projects/<topic>/script.json`（整片统一蜜獾角色、只改服装 `outfit` 不改性别；配置 `ken_burns`、`canvas_fx`、`data_viz`、`wireframe_note`）。
+1. 填写 `projects/<topic>/facts.md`（4 章结构大纲 + 实验/史料事实核查）。
+2. 填写 `projects/<topic>/storyboard.md`（分镜表：章/时间、位置、字幕与高亮词、角色/场景、运镜与动作）。
+3. 编辑 `projects/<topic>/script.json`（使用 `chapters`、`position`、`headline`、`zh`、`keywords`、`ken_burns`、`canvas_fx`、`scene_overlay`）。
 
 ### Step 2 · 前置机器校验与生图清单拆分
 ```powershell
 python scripts/prepare_and_validate.py projects/<topic>
 ```
-- 校验 `60–260s` 总时长、单镜 `≤12s`、零重复资产、前 `5s` 零行话与 `≤15 字` 钩子、6 种画法合法性。
-- 自动生成 `assets/dispatch/pack_manifest.json` 及 `surface_1_agy.txt` / `surface_2_gemini_web.txt` / `surface_3_google_flow.txt`，并更新 `episode_state.json`。
+- 校验 `90–100s` 总时长、单句 `≤20 字`、`headline` 字段、`position`（`top` / `bottom`）、`keywords` 高亮格式、无禁词（口/鼻/眉/水印/图表/进度条）。
+- 自动生成 `assets/dispatch/pack_manifest.json` 及三路清单文件，并更新 `episode_state.json`。
 
-### Step 3 · 0 额度 30 秒线框预演 + 人工盲测关卡（Gate 1）
+### Step 3 · 0 额度 30 秒线框预演 + 关键帧盲测
 ```powershell
 python engine/render.py projects/<topic> --preview 30
-python engine/render.py projects/<topic> --stills 2.5 8.5 22.0
-python engine/render.py projects/<topic> --sheet 16
+python engine/render.py projects/<topic> --stills 1.5 15.5 25.0 94.5
 ```
-- **人工确认门（3 秒路人盲测 + 看图改图四问）**：遮住底部字幕看 `review/s_0002.50.png` 与 30s 预演片，确认外行 3 秒内能说出本片要回答什么问题、运镜方向和图表信息无遮挡后，再进入 AI 生图。
+- 检查开场钩子节奏、顶部金句与底部旁白字号/高亮、`0:15` 与 `1:34` 金色衬线片名卡、无水印无图表无粒子。
 
-### Step 4 · 批量出图与冷灰暗黑 `1.14×` 归一化
-- 优先使用 3–5 张小样验证，再通过 **AGY / Gemini Web / Google Flow（`browser` 子代理操作 Nano Banana，附 `refs/honey_badger_9x16.jpg` 与 `refs/honey_badger_emotions_2x3.jpg`）** 生成剩余 16:9 条漫 PNG 放入 `projects/<topic>/assets/inbox/`。
-- 运行统一洗底与尺寸归一化（锁定冷灰暗黑色温 + `2189×1232` 即 `1.14×` 超采供 Ken Burns 运镜，同时同步至 `images/`）：
+### Step 4 · 批量出图与冷灰蓝 `1.14×` 归一化
+- 批量生成 16:9 平涂冷灰蓝 PNG 放入 `projects/<topic>/assets/inbox/`（参考 `prompts/honey_badger_prompts.json` 与 `refs/`）。
+- 运行统一尺寸归一化（`2189×1232` 即 `1.14×` 超采供慢速 Ken Burns 运镜，同时保留正红 `#c0272d` 饱和度）：
 ```powershell
 python scripts/prepare_and_validate.py projects/<topic> --ingest-inbox
 ```
 
-### Step 5 · 极速预演 & 局部增量 / 云端分布式渲染
+### Step 5 · 极速预演 / 分块精渲 / 云端渲染
 ```powershell
-# 极速静态草稿预览（验证台词节奏）
 python engine/render.py projects/<topic> --fast-preview
-
-# 本地 Canvas 2D 分块渲染（支持 --only 4,5 仅重渲改动分块，未改分块经 ffprobe 校验直接复用）
 python engine/render.py projects/<topic> --chunks 16 --jobs 4
-# 若仅修改了第 4、5 分块对应底图或特效：
+# 局部增量重渲：
 python engine/render.py projects/<topic> --chunks 16 --only 4,5 --jobs 4
-
-# 或推送至 GitHub 触发 Modal 云端渲染
-git add projects/<topic> && git commit -m "feat: render <topic>" && git push origin main
 ```
-- 可随时用 `python engine/render.py projects/<topic> --serve` 打开实时浏览器预览，或 `--det` 校验乱序 `seek(t)` 确定性、`--motion 8 10 12` 导出过渡动作条。
+- 支持 `git push` 触发 GitHub Actions + `engine/modal_render.py` 云端渲染。
 
 ### Step 6 · 自动化质检与归档导出
 ```powershell
 python engine/qa.py projects/<topic>/renders/final.mp4
 ```
-- 校验 `1920×1080 @ 30fps`、无 `≥1.2s` 黑屏与 `>3.5s` 静止帧，并默认同步导出至 `F:\完整影片-CH\`（支持配合 `scripts/youtube_upload.py` 上传）。
+- 校验 `1920×1080 @ 30fps`，同步导出至 `F:\完整影片-CH\`。

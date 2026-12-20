@@ -1,8 +1,8 @@
-/* film_runtime.js — Universal data-driven episode runner for HONEY-BADGER-STUDIO.
- * Reads script.json (and optional audio/beats.json when user uploads BGM),
- * preloads any existing images/<scene>.png files, and automatically runs:
- *   - Real AI illustration + Ken Burns + Canvas 2D FX when PNG exists
- *   - 0-Quota Canvas 2D Wireframe + real Ken Burns camera motion when PNG is missing
+/* film_runtime.js — Universal data-driven episode runner aligned with Wild Horse Effect sample.
+ * - Hard-cut 4-chapter pacing, slow Ken Burns camera motion.
+ * - Chinese-only bold Songti/Serif subtitles (top headline 68px + bottom narration 42px + keyword highlights).
+ * - Golden serif title card at intro (0:15) and outro callback (1:34).
+ * - NO English subtitle line, NO watermark, NO eyebrow, NO charts, NO progress bar, NO dust/vignette.
  */
 (function (G) {
   'use strict';
@@ -17,13 +17,22 @@
 
     for (let i = 0; i < segs.length; i++) {
       const s = segs[i];
-      const dur = Math.max(0.8, Number(s.duration_sec || 4.0));
-      const gap = Math.max(0.0, Number(s.gap == null ? 0.3 : s.gap));
+      const dur = Math.max(0.8, Number(s.duration_sec || 3.0));
+      const gap = Math.max(0.0, Number(s.gap == null ? 0.0 : s.gap));
       const start = cursor;
       const speechEnd = start + dur;
       const end = speechEnd + gap;
       spans.push(Object.assign({}, s, { start, speechEnd, end, spanDur: end - start }));
-      subs.push({ a: start, b: speechEnd, zh: s.zh || '', en: s.en || '' });
+      subs.push({
+        a: start,
+        b: speechEnd,
+        zh: s.zh || '',
+        headline: s.headline || '',
+        position: s.position || (s.headline ? 'top' : 'bottom'),
+        keywords: Array.isArray(s.keywords) ? s.keywords : [],
+        sub_color: s.sub_color || '',
+        is_title_card: Boolean(s.is_title_card || s.scene === 'title_card' || s.scene === 'outro_end'),
+      });
       cursor = end;
     }
 
@@ -85,7 +94,8 @@
       draw(fr, t) {
         let idx = 0;
         for (let i = 0; i < spans.length; i++) {
-          if (t >= spans[i].start && t <= spans[i].end) { idx = i; break; }
+          if (t >= spans[i].start && t < spans[i].end) { idx = i; break; }
+          if (i === spans.length - 1) idx = i;
         }
         const sp = spans[idx];
         const tLocal = Math.max(0, t - sp.start);
@@ -93,56 +103,30 @@
 
         if (customOverrides[sp.scene]) {
           customOverrides[sp.scene](fr, sp, p, tLocal, sp.spanDur, t, imgCache);
-        } else if (sp.scene === 'title_card' || (sp.canvas_fx && sp.canvas_fx.type === 'title_card')) {
-          HB.titleCard(fr, tLocal, sp.spanDur, script.title_zh || '', script.title_en || '');
-        } else if (sp.data_viz && sp.data_viz.kind === 'dual_liquid_bars') {
-          HB.drawDualLiquidBars(fr, sp.data_viz, p, t);
+        } else if (sp.scene === 'title_card' || sp.is_title_card && sp.scene !== 'outro_end') {
+          const tagline = sp.tagline != null ? sp.tagline : (script.title_tagline || '');
+          HB.titleCard(fr, tLocal, sp.spanDur, script.title_zh || '', script.title_en || '', tagline);
         } else if (sp.scene === 'outro_end') {
-          const coverKey = script.cover_scene || (spans[0] && spans[0].scene);
-          const coverImg = imgCache[coverKey];
-          if (coverImg) {
-            fr.g({ a: 0.42 }, () => HB.drawImageWithKenBurns(fr, coverImg, sp, p, tLocal, sp.spanDur));
-          } else {
-            fr.g({ a: 0.48 }, () => HB.drawWireframeStage(fr, spans[0] || sp, p, tLocal, sp.spanDur, t));
-          }
-          HB.titleCard(fr, tLocal, sp.spanDur, script.title_zh || '', script.title_en || '');
+          HB.titleCard(fr, tLocal, sp.spanDur, script.title_zh || '', script.title_en || '', sp.tagline || '');
         } else {
           const img = imgCache[sp.scene];
           if (img) HB.drawImageWithKenBurns(fr, img, sp, p, tLocal, sp.spanDur);
-          else HB.drawWireframeStage(fr, sp, p, tLocal, sp.spanDur, t);
+          else HB.drawWireframeStage(fr, sp, p, tLocal, sp.spanDur);
         }
 
-        if (sp.badge) {
-          const ba = VK.E.out3(VK.clamp((tLocal - 0.12) / 0.45));
-          HB.drawInkBadge(fr, 120, 96, sp.badge.title, sp.badge.sub || '', {
-            accent: sp.badge.accent || 'brass', alpha: ba, size: 32,
-          });
-        }
-        if (sp.metric) {
-          const ma = VK.E.out3(VK.clamp((tLocal - 0.15) / 0.45));
-          HB.nakedMetric(fr, sp.metric.cx || 1360, sp.metric.cy || 430, sp.metric.value, sp.metric.label, {
-            badge: sp.metric.badge, accent: sp.metric.accent, a: ma,
-          });
-        }
-        if (sp.citation) {
-          const ca = VK.fade(tLocal, 0.15, sp.spanDur - 0.15, 0.35, 0.35);
-          HB.citation(fr, sp.citation.original, sp.citation.zh, sp.citation.byline, ca);
+        if (sp.scene_overlay) {
+          HB.drawSceneOverlay(fr, sp.scene_overlay, tLocal, sp.spanDur);
         }
 
-        HB.drawDust(fr, t, 0.72);
-        if (sp.paper_scraps) HB.drawPaperScraps(fr, t, 22, 1.3, 0.48);
-        HB.drawVignette(fr, 0.50);
-
-        /* Opening 0.45s fade-in & ending fade-to-dark-slate */
+        /* Gentle opening fade-in & ending fade-out to deep slate */
         let fadeAlpha = 0;
-        if (t < 0.45) fadeAlpha = 1 - t / 0.45;
-        else if (t > totalDur - 1.4) fadeAlpha = VK.clamp(1 - (totalDur - t) / 1.4);
+        if (t < 0.25) fadeAlpha = 1 - t / 0.25;
+        else if (t > totalDur - 0.7) fadeAlpha = VK.clamp(1 - (totalDur - t) / 0.7);
         if (fadeAlpha > 0.005) {
-          fr.rect(0, 0, VK.W, VK.H, { fill: '#0D1117', a: fadeAlpha });
+          fr.rect(0, 0, VK.W, VK.H, { fill: HB.PAL.bgDeep, a: fadeAlpha });
         }
 
         HB.subs(fr, t, totalDur, subs);
-        HB.watermark(fr, 0.85);
       },
     });
   }
