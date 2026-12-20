@@ -28,6 +28,8 @@ OVER_W, OVER_H = 2189, 1232  # 1.14x oversample for slow Ken Burns motion
 ALLOWED_POSITIONS = {"top", "bottom", "center"}
 ALLOWED_HIGHLIGHT_COLORS = {"red", "gold", "blue", "white"}
 HEX_COLOR_RE = re.compile(r"^#[0-9a-fA-F]{6}$")
+# Story roles played by the recurring anthropomorphic honey badger lead.
+HONEY_BADGER_ROLES = {"protagonist", "matador", "psychologist", "provoker"}
 
 FORBIDDEN_PROMPT_PHRASES = [
     "gender swap",
@@ -211,6 +213,11 @@ def build_scene_prompt(seg: dict[str, Any], spec: dict[str, Any]) -> str:
     if isinstance(characters, list) and len(characters) == 0:
         tpl = spec.get("empty_scene_template", "")
         prompt = tpl.replace("[location/room]", action)
+    elif isinstance(characters, list) and not any(c in HONEY_BADGER_ROLES for c in characters):
+        # Animal-only scene (bull / wild horse / bat): keep the honey badger character rule intact
+        # and do not force the honey badger template onto non-honey-badger creatures.
+        tpl = spec.get("creature_scene_template_16x9") or spec.get("character_scene_template_16x9", "")
+        prompt = tpl.replace("[scene_action_and_location]", action)
     else:
         tpl = spec.get("character_scene_template_16x9", "")
         prompt = (

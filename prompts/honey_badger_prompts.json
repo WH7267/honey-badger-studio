@@ -1,6 +1,6 @@
 {
-  "name": "Wild Horse Effect Reference Style Spec (2D Flat Cool-Slate Webtoon)",
-  "version": "3.0",
+  "name": "Honey Badger Dark-Slate 2D Webtoon Style Spec (Wild Horse Effect Sample Alignment)",
+  "version": "3.1",
   "reference_sample": {
     "title_zh": "野马效应",
     "title_en": "WILD HORSE EFFECT",
@@ -20,6 +20,9 @@
     "bg_slate": "#1b2430",
     "wall_slate": "#2a3442",
     "pale_skin": "#d5d8dd",
+    "pale_grey": "#CCD2D8",
+    "taupe": "#84796F",
+    "charcoal_fur": "#14181e",
     "accent_red": "#c0272d",
     "accent_red_glow": "#e63940",
     "ink": "#0e131a",
@@ -37,27 +40,30 @@
     "gold_glow": "#d9a441",
     "ice_blue": "#8dc3f0"
   },
-  "color_rule": "Strictly low-saturation cool slate blue-grey palette across the entire frame (#1b2430 background, #2a3442 walls, #d5d8dd pale grey skin). The ONLY high-saturation color permitted is pure crimson red (~#c0272d): matador red cape/cloth, red rope, red dot, red pocket square, and glowing red eyes when enraged (e.g., black bull). Do NOT introduce other saturated colors.",
-  "character_rule": "All human/humanoid characters share the exact same blank featureless style: pale grey skin (#d5d8dd), completely smooth flat face with ONLY two solid black hollow eyes (strictly NO nose, NO mouth, NO eyebrows, NO pupils, NO sclera). Flat desaturated clothing colors (grey hoodie, white suit, white lab coat). Never change gender or facial structure of the protagonist.",
-  "style_core": "2D flat digital illustration webtoon style, clean dark ink outlines, cool desaturated slate blue-grey palette (background #1b2430, walls #2a3442, pale grey skin #d5d8dd), minimal subtle cel shading, dim flat overcast lighting, moody minimalist psychological fable atmosphere. Pure crimson red (#c0272d) is the ONLY high-saturation accent color.",
-  "default_outfit": "desaturated grey pullover hoodie with dark slate trousers",
+  "color_rule": "Strictly low-saturation cool slate blue-grey palette across the entire frame (#1b2430 background, #2a3442 walls, #d5d8dd pale grey face). The ONLY high-saturation color permitted is pure crimson red (~#c0272d): matador red cape/cloth, red rope, red dot, red pocket square, and glowing red eyes when enraged (e.g., black bull). Do NOT introduce other saturated colors.",
+  "character_rule": "Single recurring anthropomorphic honey badger lead across the entire film: NEVER change gender or facial structure; ONLY change [outfit] when the era or scene requires it. Every human-like story role (protagonist, matador, psychologist, provoker) is played by this same honey badger character in a different outfit.",
+  "style_core": "2D flat digital illustration webtoon style, clean dark ink outlines, cool desaturated slate blue-grey palette (background #1b2430, walls #2a3442, pale grey face #d5d8dd, dusty taupe #84796F), minimal subtle cel shading, dim flat overcast lighting, moody minimalist psychological fable atmosphere. Pure crimson red (#c0272d) is the ONLY high-saturation accent color.",
+  "character_honey_badger_9x16": "An eerie minimalist anthropomorphic honey badger character standing upright and straight facing forward, arms relaxed at sides, three-quarter portrait. Compact, stocky honey badger build with very small, low, rounded ears set close to the sides of the head. Wearing a muted dark charcoal utility jacket with two chest flap pockets over a dark charcoal t-shirt, paired with dark slate grey trousers. Iconic honey badger two-tone fur pattern covering the head, neck, and upper shoulders: a pale grey and dusty taupe dorsal mantle running across the crown of the head and down the outer shoulders, sharply separated from the dark charcoal-black neck, face border, and lower fur. Pale greyish hands with blunt, slightly dark claws hanging relaxed at the sides. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black horizontal oval hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils). Set against a flat dark navy slate wall background with a simple muted grey-brown horizontal baseboard. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette, soft subtle cel shading, dim flat lighting, eerie minimalist mood --ar 9:16",
+  "character_scene_template_16x9": "[scene_action_and_location]. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing [outfit], pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. [emotion_cue]. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+  "creature_scene_template_16x9": "[scene_action_and_location]. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+  "default_outfit": "muted dark charcoal utility jacket with two chest flap pockets over a dark charcoal t-shirt and dark slate grey trousers",
+  "emotion_cues": {
+    "neutral": "upright straight posture, standard horizontal oval hollow black eyes",
+    "angry": "head slightly lowered forward, shoulders tensed, black hollow eyes narrowed and slanted sharply downward toward the center",
+    "sad": "head bowed slightly, shoulders visibly slumped downward, black hollow eyes drooping downward at the outer corners",
+    "surprised": "head pulled slightly back, shoulders subtly raised, black hollow eyes widened into larger rounder ovals",
+    "confused": "head tilted clearly to the right, one shoulder slightly shrugged, asymmetrical hollow black eyes with one slightly narrower than the other",
+    "scared": "hunched defensive posture with head tucked slightly into the collar, hollow black eyes shrunk smaller and closer together, tiny muted dark-ink stress lines beside the head",
+    "smug": "relaxed composed upright posture, slight head tilt, calm flat hollow black eyes"
+  },
   "characters": {
-    "protagonist": "Young man in a flat desaturated grey pullover hoodie and dark slate trousers, pale grey skin (#d5d8dd), completely blank featureless face with ONLY two solid black hollow eyes (no nose, no mouth, no eyebrows, no pupils)",
-    "matador": "Old matador wearing a desaturated white suit (#d9dde2) with subtle dark seams, a horned mask, and holding or draping a vivid pure crimson red cape/cloth (#c0272d), pale grey blank face with ONLY two solid black hollow eyes",
+    "protagonist": "Anthropomorphic honey badger protagonist: compact stocky honey badger build with very small low rounded ears, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, completely blank smooth flat featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), pale greyish hands with blunt slightly dark claws, wearing a desaturated grey pullover hoodie and dark slate trousers",
+    "matador": "Anthropomorphic honey badger matador: same honey badger build and two-tone pale grey and dusty taupe dorsal mantle over dark charcoal-black neck fur, blank pale grey face with ONLY two solid black hollow eyes, wearing a desaturated white suit (#d9dde2) with a horned mask, holding or draping a vivid pure crimson red cape/cloth (#c0272d)",
     "bull": "Large powerful black bull (#171c22) with sharp pale white horns, muscular flat cel-shaded silhouette, glowing crimson red eyes (#c0272d / #e63940) when enraged",
     "wild_horse": "Lean pale ash-grey wild horse (#b8bec6) with dark charcoal flowing mane and tail (#232932), clean dark ink outlines, flat desaturated shading",
     "bat": "Small dark charcoal-black bat silhouette with angular folded or spread wings, tiny crimson bite mark dot (#c0272d) only on the wound",
-    "psychologist": "Psychologist in a flat desaturated white lab coat (#cfd5dc) holding a plain clipboard, pale grey blank featureless face with ONLY two solid black hollow eyes (no nose, no mouth, no eyebrows, no pupils)",
-    "provoker": "The provoker wearing a crisp desaturated white suit (#d9dde2) with a vivid pure crimson red pocket square (#c0272d), pale grey blank featureless face with ONLY two solid black hollow eyes (no nose, no mouth, no eyebrows, no pupils)"
-  },
-  "emotion_cues": {
-    "neutral": "upright calm posture, standard horizontal oval solid black hollow eyes",
-    "angry": "head slightly lowered, shoulders tensed forward, solid black hollow eyes narrowed and slanted sharply downward; optional glowing crimson red eye tint (#c0272d) via canvas_fx",
-    "sad": "head bowed, shoulders slumped heavily, hollow black eyes drooping softly downward",
-    "surprised": "head pulled slightly back, shoulders subtly raised, hollow black eyes widened into rounder ovals",
-    "confused": "head tilted gently to one side, one shoulder subtly lifted, slightly asymmetrical hollow black eyes",
-    "scared": "hunched defensive posture, hollow black eyes slightly smaller and closer together",
-    "smug": "relaxed composed upright posture, slight head tilt, calm flat hollow black eyes contrasting against an enraged opponent"
+    "psychologist": "Anthropomorphic honey badger psychologist: same honey badger build and two-tone pale grey and dusty taupe dorsal mantle over dark charcoal-black neck fur, blank pale grey face with ONLY two solid black hollow eyes, wearing a flat desaturated white lab coat (#cfd5dc) holding a plain clipboard",
+    "provoker": "Anthropomorphic honey badger provoker: same honey badger build and two-tone pale grey and dusty taupe dorsal mantle over dark charcoal-black neck fur, blank pale grey face with ONLY two solid black hollow eyes, wearing a crisp desaturated white suit (#d9dde2) with a vivid pure crimson red pocket square (#c0272d)"
   },
   "scene_templates": {
     "bullring_night": "Nighttime circular bullfighting arena with tiered cold dark slate stone bleachers, weathered dark wooden barrier fences, and heavy wooden gate door, dim flat moonlight overcast lighting, background #1b2430 and walls #2a3442, clean dark ink outlines, flat 2D cel shading, ONLY crimson red (#c0272d) allowed on the matador's cloth or bull's glowing red eyes, NO text, NO watermark --ar 16:9",
@@ -65,7 +71,6 @@
     "night_steppe": "Vast dark nighttime grassland steppe wilderness under an overcast slate sky (#1b2430), low rolling desaturated hills and flat silhouettes of dry grass blades, dim flat lighting, clean dark ink outlines, flat 2D illustration style, NO text, NO watermark --ar 16:9",
     "indoor_room": "Quiet minimalist indoor room with flat cool slate-grey walls (#2a3442), simple dark baseboard, minimal furniture silhouette (table/chair/door), dim flat lighting, eerie calm mood, background #1b2430, clean dark ink outlines, flat 2D cel shading, NO text, NO watermark --ar 16:9"
   },
-  "character_scene_template_16x9": "[scene_action_and_location]. Featuring flat 2D minimalist characters with pale grey skin (#d5d8dd) and completely blank featureless faces containing ONLY two solid black hollow eyes (strictly no nose, no mouth, no eyebrows, no pupils, no sclera), wearing [outfit]. [emotion_cue]. 2D flat digital illustration webtoon style, clean dark ink outlines, low-saturation cool slate blue-grey palette (background #1b2430, wall #2a3442, pale skin #d5d8dd), subtle minimal cel shading, dim flat lighting, calm moody fable atmosphere. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
   "empty_scene_template": "Empty [location/room] viewed straight-on, no characters, flat cold slate walls (#2a3442) and deep slate background (#1b2430), dim flat overcast lighting, 2D flat digital illustration webtoon style, clean dark ink outlines, low-saturation cool palette, subtle minimal cel shading, NO text, NO watermark --ar 16:9",
   "prop_template": "Isolated [object(s)] on a solid flat dark slate background (#1b2430), 2D flat digital illustration webtoon style, clean dark ink outlines, low-saturation cool grey palette (pure crimson red #c0272d ONLY if the prop is a red cloth, red rope, or red dot), minimal cel shading, NO text, NO watermark --ar 1:1",
   "typography": {
@@ -147,5 +152,5 @@
       { "index": 4, "name": "启示", "start_sec": 79, "end_sec": 96, "role": "放下红布止损 → 全红/淡蓝金句 → 1:34 片尾片名卡回扣" }
     ]
   },
-  "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, human nose, mouth, lips, teeth, eyebrows, pupils, sclera, realistic, 3D render, anime sparkles, multiple saturated colors, neon, warm sunlight, dramatic rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+  "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
 }

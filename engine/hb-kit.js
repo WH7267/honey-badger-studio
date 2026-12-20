@@ -26,6 +26,8 @@
     brassLight: '#f6e2b3',
     iceBlue: '#8dc3f0',
     lineDim: '#3a4656',
+    taupe: '#84796F',
+    charcoalFur: '#14181e',
   };
 
   const HL_COLORS = {
@@ -154,26 +156,39 @@
     fr.line(320, 0, 320, 760, { color: '#1f2834', w: 2 });
     fr.line(1600, 0, 1600, 760, { color: '#1f2834', w: 2 });
 
-    /* Minimalist flat character placeholder: pale grey blank face + ONLY 2 solid black hollow eyes */
-    const cx = W / 2, cy = 500;
+    /* Minimalist flat HONEY BADGER placeholder: stocky build, small low rounded ears,
+     * two-tone pale grey + dusty taupe dorsal mantle over dark charcoal-black neck fur,
+     * blank pale grey face + ONLY 2 solid black hollow eyes */
+    const cx = W / 2, cy = 470;
     const emo = segObj.emotion || 'neutral';
-    const tilt = emo === 'confused' ? 0.08 : emo === 'sad' ? -0.05 : 0;
+    const tilt = emo === 'confused' ? 0.1 : emo === 'sad' ? -0.06 : 0;
     const hasRedAccent = (segObj.characters || []).includes('matador') || (segObj.characters || []).includes('provoker');
     fr.g({ at: [cx, cy], rot: tilt }, () => {
-      /* Flat desaturated shoulders / hoodie silhouette */
-      fr.rect(-110, 20, 220, 240, { r: 24, fill: '#4c5663', stroke: PAL.ink, w: 3 });
+      /* Stocky shoulders / utility-jacket silhouette */
+      fr.rect(-118, 28, 236, 190, { r: 28, fill: '#3f4a58', stroke: PAL.ink, w: 3 });
+      fr.line(-56, 74, -56, 205, { color: PAL.lineDim, w: 2 });
+      fr.line(56, 74, 56, 205, { color: PAL.lineDim, w: 2 });
       if (hasRedAccent) {
-        fr.poly([[-160, 70], [-50, 95], [-100, 230]], { fill: PAL.crimson, stroke: PAL.ink, w: 2.5, close: true });
+        fr.poly([[-168, 82], [-56, 104], [-108, 236]], { fill: PAL.crimson, stroke: PAL.ink, w: 2.5, close: true });
       }
-      /* Neck & smooth blank pale grey head (#d5d8dd) */
-      fr.rect(-24, -10, 48, 42, { fill: PAL.paleSkin, stroke: PAL.ink, w: 2.5 });
-      fr.ellipse(0, -68, 64, 74, { fill: PAL.paleSkin, stroke: PAL.ink, w: 3 });
-      /* ONLY two solid black hollow oval eyes (no nose, no mouth, no eyebrows, no pupils) */
+      /* Head with dark charcoal-black fur border */
+      fr.ellipse(0, -48, 80, 86, { fill: PAL.charcoalFur, stroke: PAL.ink, w: 3 });
+      /* Iconic two-tone dorsal mantle: pale grey + dusty taupe across crown & outer shoulders */
+      fr.ellipse(0, -86, 62, 40, { fill: PAL.taupe, stroke: PAL.ink, w: 2 });
+      fr.ellipse(0, -100, 44, 22, { fill: PAL.paleGrey, a: 0.85 });
+      /* Very small low rounded ears set close to the sides of the head */
+      fr.circle(-74, -44, 15, { fill: PAL.charcoalFur, stroke: PAL.paleGrey, w: 2.5 });
+      fr.circle(74, -44, 15, { fill: PAL.charcoalFur, stroke: PAL.paleGrey, w: 2.5 });
+      fr.circle(-74, -44, 7, { fill: PAL.taupe });
+      fr.circle(74, -44, 7, { fill: PAL.taupe });
+      /* Smooth blank featureless pale grey face */
+      fr.ellipse(0, -34, 56, 50, { fill: PAL.paleSkin, stroke: PAL.ink, w: 2.5 });
+      /* ONLY two solid black hollow oval eyes (no snout, no nose, no mouth, no eyebrows, no pupils) */
       const eyeRy = emo === 'surprised' ? 12 : emo === 'angry' ? 6 : 8;
       const eyeRotL = emo === 'angry' ? 0.24 : 0;
       const eyeRotR = emo === 'angry' ? -0.24 : 0;
-      fr.ellipse(-24, -70, 13, eyeRy, { fill: PAL.ink, rot: eyeRotL });
-      fr.ellipse(24, -70, 13, eyeRy, { fill: PAL.ink, rot: eyeRotR });
+      fr.ellipse(-23, -36, 13, eyeRy, { fill: PAL.ink, rot: eyeRotL });
+      fr.ellipse(23, -36, 13, eyeRy, { fill: PAL.ink, rot: eyeRotR });
     });
 
     x.restore();
