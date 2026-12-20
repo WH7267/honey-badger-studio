@@ -1,0 +1,44 @@
+{
+  "studio": "HONEY-BADGER-STUDIO",
+  "export_dir_windows": "F:\\完整影片-CH",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "duration_range_sec": [60, 260],
+  "safe_zone": { "x0": 240, "x1": 1680, "y0": 170, "y1": 790 },
+  "subtitles": {
+    "zh_font": "msyhbd",
+    "zh_size": 48,
+    "zh_y": 914,
+    "en_font": "georgia",
+    "en_size": 34,
+    "en_y": 984,
+    "max_sec_width": 1360
+  },
+  "watermark": {
+    "mode": "cat_only",
+    "eyebrow_enabled": false,
+    "top_label": "猫知大赏 · Vibe Catpedia",
+    "br_label": "猫知大赏"
+  },
+  "styles": [
+    {
+      "id": "dark_slate_webtoon",
+      "name": "冷灰暗黑条漫 × 黑金无框图表",
+      "palette": {
+        "bg": "#0D1117",
+        "bg_slate": "#161D27",
+        "wall_slate": "#222D3C",
+        "ink": "#090B0F",
+        "taupe": "#84796F",
+        "pale_grey": "#CCD2D8",
+        "soft_white": "#E4E8EC",
+        "muted_grey": "#86919E",
+        "brass": "#BCA066",
+        "brass_light": "#DAC491",
+        "crimson": "#B04C42",
+        "paper": "#BABFC4"
+      },
+      "look": { "bloom": 0.20, "grain": 0.035, "vignette": 0.50 }
+    }
+  ]
+}

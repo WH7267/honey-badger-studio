@@ -1,0 +1,38 @@
+{
+  "name": "Honey Badger Dark-Slate 2D Webtoon Style Spec",
+  "version": "2.0",
+  "default_resolution": "1920x1080",
+  "default_fps": 30,
+  "oversample_factor": 1.14,
+  "oversample_resolution": "2189x1232",
+  "palette": {
+    "bg_deep": "#0D1117",
+    "bg_slate": "#161D27",
+    "wall_slate": "#222D3C",
+    "ink": "#090B0F",
+    "taupe": "#84796F",
+    "pale_grey": "#CCD2D8",
+    "soft_white": "#E4E8EC",
+    "muted_grey": "#86919E",
+    "brass": "#BCA066",
+    "brass_light": "#DAC491",
+    "crimson": "#B04C42",
+    "paper": "#BABFC4"
+  },
+  "character_rule": "Single recurring anthropomorphic honey badger lead across the entire film: NEVER change gender or facial structure; ONLY change [outfit] when the era or scene requires it.",
+  "style_core": "2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue #161D27, charcoal #0D1117, dusty taupe #84796F, pale grey #CCD2D8), soft subtle cel shading, dim flat lighting, eerie minimalist mood",
+  "character_honey_badger_9x16": "An eerie minimalist anthropomorphic honey badger character standing upright and straight facing forward, arms relaxed at sides, three-quarter portrait. Compact, stocky honey badger build with very small, low, rounded ears set close to the sides of the head. Wearing a muted dark charcoal utility jacket with two chest flap pockets over a dark charcoal t-shirt, paired with dark slate grey trousers. Iconic honey badger two-tone fur pattern covering the head, neck, and upper shoulders: a pale grey and dusty taupe dorsal mantle running across the crown of the head and down the outer shoulders, sharply separated from the dark charcoal-black neck, face border, and lower fur. Pale greyish hands with blunt, slightly dark claws hanging relaxed at the sides. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black horizontal oval hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils). Set against a flat dark navy slate wall background with a simple muted grey-brown horizontal baseboard. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette, soft subtle cel shading, dim flat lighting, eerie minimalist mood --ar 9:16",
+  "character_scene_template_16x9": "[scene_action_and_location]. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing [outfit], pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. [emotion_cue]. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels.",
+  "default_outfit": "muted dark charcoal utility jacket with two chest flap pockets over a dark charcoal t-shirt and dark slate grey trousers",
+  "emotion_cues": {
+    "neutral": "upright straight posture, standard horizontal oval hollow black eyes",
+    "angry": "head slightly lowered forward, shoulders tensed, black hollow eyes narrowed and slanted sharply downward toward the center",
+    "sad": "head bowed slightly, shoulders visibly slumped downward, black hollow eyes drooping downward at the outer corners",
+    "surprised": "head pulled slightly back, shoulders subtly raised, black hollow eyes widened into larger rounder ovals",
+    "confused": "head tilted clearly to the right, one shoulder slightly shrugged, asymmetrical hollow black eyes with one slightly narrower than the other",
+    "scared": "hunched defensive posture with head tucked slightly into the collar, hollow black eyes shrunk smaller and closer together, tiny muted dark-ink stress lines beside the head"
+  },
+  "empty_scene_template": "Empty [location/room] viewed straight-on, no characters, dark navy slate walls with simple baseboards, 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, muted grey-brown, dusty taupe, pale grey), soft subtle cel shading, dim flat eerie minimalist lighting --ar 16:9",
+  "prop_template": "Isolated [object(s)] on a solid flat dark navy slate background, no text, 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (pale grey, dusty taupe, charcoal), soft subtle cel shading, eerie minimalist style --ar 1:1",
+  "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, anime sparkles, realistic, 3D render, vibrant colors, neon, warm sunlight, dramatic shadows, messy sketch lines, text, Chinese characters, numbers, labels, watermark"
+}

@@ -1,0 +1,38 @@
+name: YouTube Scheduled Auto-Upload
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max videos to upload this run"
+        required: true
+        default: "3"
+      dry_run:
+        description: "Dry run only"
+        required: true
+        default: false
+        type: boolean
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install --quiet google-api-python-client google-auth-oauthlib
+      - name: Dry-run or upload queue
+        env:
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN_ZH: ${{ secrets.YT_TOKEN_ZH }}
+        run: |
+          mkdir -p secrets
+          if [ -n "$YT_CLIENT_SECRET" ]; then printf '%s' "$YT_CLIENT_SECRET" > secrets/youtube_client_secret.json; fi
+          if [ -n "$YT_TOKEN_ZH" ]; then printf '%s' "$YT_TOKEN_ZH" > secrets/token_zh.json; fi
+          DRY_ARG=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then DRY_ARG="--dry-run"; fi
+          python scripts/youtube_upload.py --limit "${{ inputs.limit }}" $DRY_ARG

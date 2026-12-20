@@ -1,0 +1,96 @@
+name: Cloud Render Honey Badger Studio
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "projects/*/film.js"
+      - "projects/*/script.json"
+      - "projects/*/images/*.png"
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project folder (e.g. projects/郁金香泡沫_tulip_mania)"
+        required: true
+      runner_mode:
+        description: "Render backend (auto uses Modal when secrets exist, or force github)"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - modal
+          - github
+
+jobs:
+  render:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip render]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Resolve target project
+        id: cfg
+        env:
+          HAS_MODAL: ${{ secrets.MODAL_TOKEN_ID != '' && secrets.MODAL_TOKEN_SECRET != '' }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            PROJ="${{ inputs.project }}"
+            MODE="${{ inputs.runner_mode }}"
+          else
+            PROJ=$(git -c core.quotePath=false diff --name-only HEAD~1 HEAD | grep -E '^projects/[^/]+/(film\.js|script\.json|images/.*\.png)$' | head -n1 | cut -d/ -f1,2)
+            if [ -z "$PROJ" ] || [ ! -f "$PROJ/film.js" ]; then
+              echo "No changed project detected under projects/*."
+              exit 1
+            fi
+            MODE="auto"
+          fi
+          if [ "$MODE" = "auto" ]; then
+            USE_MODAL="$HAS_MODAL"
+          elif [ "$MODE" = "modal" ]; then
+            USE_MODAL="true"
+          else
+            USE_MODAL="false"
+          fi
+          echo "project=$PROJ" >> "$GITHUB_OUTPUT"
+          echo "use_modal=$USE_MODAL" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Render via Modal distributed cloud
+        if: steps.cfg.outputs.use_modal == 'true'
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          pip install --upgrade pip modal
+          modal run engine/modal_render.py --project "${{ steps.cfg.outputs.project }}"
+
+      - name: Fallback - Render on GitHub Runner
+        if: steps.cfg.outputs.use_modal != 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg chromium-browser fonts-noto-cjk
+          pip install --upgrade pip numpy pillow aiohttp
+          python engine/get_fonts.py
+          PROJ="${{ steps.cfg.outputs.project }}"
+          python engine/render.py "$PROJ" --det
+          python engine/render.py "$PROJ" --chunks 16 --jobs 4
+          python engine/qa.py "$PROJ/renders/final.mp4" --allow-silent
+
+      - name: Upload rendered MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: honey-badger-video
+          path: ${{ steps.cfg.outputs.project }}/renders/final.mp4
+          retention-days: 14

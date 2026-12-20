@@ -1,0 +1,8 @@
+**/renders/
+**/review/
+**/assets/inbox/
+**/assets/normalized/
+**/__pycache__/
+secrets/
+*.pyc
+.DS_Store

@@ -1,0 +1,103 @@
+{
+  "title_zh": "在这里填写中文片名",
+  "title_en": "English Episode Title Here",
+  "cover_scene": "hook_open",
+  "bpm": 112.9,
+  "beat_snap": false,
+  "export_dir": "F:\\完整影片-CH",
+  "segments": [
+    {
+      "id": "s01",
+      "scene": "hook_open",
+      "draw_mode": "亲自试",
+      "duration_sec": 4.2,
+      "gap": 0.25,
+      "zh": "如果一粒米涨到一百元，你会怎么办？",
+      "en": "What happens when one grain of rice costs a hundred yuan?",
+      "outfit": "muted dark charcoal utility jacket with two chest flap pockets",
+      "emotion": "surprised",
+      "ken_burns": { "z0": 1.0, "z1": 1.1, "x0": 0.0, "x1": 0.08, "y0": 0.0, "y1": -0.05 },
+      "canvas_fx": { "type": "none" },
+      "wireframe_note": "单焦点构图：蜜獾盯着天平上的米粒与纸币，零行话大白话开场。",
+      "prompt_params": {
+        "scene_action_and_location": "Standing before a dim wooden counter looking at a brass balance scale holding one grain of rice against a thick stack of paper bills"
+      }
+    },
+    {
+      "id": "s02",
+      "scene": "title_card",
+      "draw_mode": "只上字",
+      "duration_sec": 3.8,
+      "gap": 0.65,
+      "zh": "今天，我们拆解这场危机背后的底层机制。",
+      "en": "Today we unpack the mechanism behind this collapse.",
+      "ken_burns": { "z0": 1.0, "z1": 1.04, "x0": 0, "x1": 0, "y0": 0, "y1": 0 },
+      "canvas_fx": { "type": "title_card" },
+      "wireframe_note": "第 4 小节前后（~8.5s）黑金细线片名卡破题。",
+      "citation": {
+        "original": "Archive Case Study",
+        "zh": "历史档案实证",
+        "byline": "90%+ 可核查史料"
+      }
+    },
+    {
+      "id": "s03",
+      "scene": "scene_01",
+      "draw_mode": "照着句子画",
+      "duration_sec": 5.0,
+      "gap": 0.35,
+      "zh": "规定一出，所有黄金必须强行上交。",
+      "en": "Once the decree dropped, all gold had to be turned in.",
+      "outfit": "muted dark charcoal utility jacket with two chest flap pockets",
+      "emotion": "angry",
+      "ken_burns": { "z0": 1.02, "z1": 1.11, "x0": -0.15, "x1": 0.15, "y0": 0.0, "y1": 0.0 },
+      "canvas_fx": {
+        "type": "eye_glow_red",
+        "at": 0.45,
+        "left_eye": [0.488, 0.404],
+        "right_eye": [0.512, 0.404]
+      },
+      "badge": { "title": "强行收兑令", "sub": "COMPULSORY SURRENDER", "accent": "crimson" },
+      "wireframe_note": "蜜獾在冷灰柜台前表情紧绷，Canvas 2D 在 45% 处触发眼睛泛红特效，省去额外生图。",
+      "prompt_params": {
+        "scene_action_and_location": "Standing in a dark slate vault room beside stacked bullion crates and official stamped notices"
+      }
+    },
+    {
+      "id": "s04",
+      "scene": "data_dual_bars",
+      "draw_mode": "当场做一遍",
+      "duration_sec": 6.5,
+      "gap": 0.35,
+      "zh": "黄金停在原地，纸币却冲破上限疯狂印制。",
+      "en": "Gold stayed frozen while paper issuance shattered the cap.",
+      "ken_burns": { "z0": 1.0, "z1": 1.02, "x0": 0, "x1": 0, "y0": 0, "y1": 0 },
+      "canvas_fx": { "type": "none" },
+      "data_viz": {
+        "kind": "dual_liquid_bars",
+        "headline": "实金存量 vs 纸币发行",
+        "left_label": "金库实金",
+        "left_val": "166 万两",
+        "left_frac": 0.38,
+        "right_label": "纸币发行",
+        "right_val": "130 万亿",
+        "right_frac": 0.94,
+        "cap_frac": 0.25,
+        "cap_label": "法定上限 20 亿"
+      },
+      "wireframe_note": "双液柱对比引擎：右侧波浪液柱冲破虚线封顶并触发数值跳动。"
+    },
+    {
+      "id": "s05",
+      "scene": "outro_end",
+      "draw_mode": "只上字",
+      "duration_sec": 4.0,
+      "gap": 0.0,
+      "zh": "信用一旦透支，再厚的纸也压不住现实。",
+      "en": "Once trust is spent, no stack of paper can hold reality down.",
+      "ken_burns": { "z0": 1.04, "z1": 1.0, "x0": 0.0, "x1": 0.0, "y0": 0.0, "y1": 0.0 },
+      "canvas_fx": { "type": "cover_callback", "fade_out_sec": 1.5 },
+      "wireframe_note": "片尾回扣封面底图 + 金句收束 + 3-4 秒缓黑结束。"
+    }
+  ]
+}
