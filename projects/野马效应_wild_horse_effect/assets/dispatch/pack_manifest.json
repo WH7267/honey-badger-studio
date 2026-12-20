@@ -1,0 +1,488 @@
+{
+  "episode": "野马效应_wild_horse_effect",
+  "generated_at": "2026-12-20 21:18:28",
+  "missing_count": 28,
+  "items": [
+    {
+      "id": "s02",
+      "scene": "sword_vs_red_cloth",
+      "scene_type": "bullring_night",
+      "target_file": "sword_vs_red_cloth.png",
+      "emotion": "neutral",
+      "characters": [
+        "matador"
+      ],
+      "outfit": "desaturated white suit with horned mask",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Minimalist bullring dirt ground in dim flat lighting showing a desaturated cool grey sharp sword on the left side and a folded vivid pure crimson red cloth (#c0272d) on the right side. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated white suit with horned mask, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. upright straight posture, standard horizontal oval hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s03",
+      "scene": "matador_pick_cloth",
+      "scene_type": "bullring_night",
+      "target_file": "matador_pick_cloth.png",
+      "emotion": "smug",
+      "characters": [
+        "matador"
+      ],
+      "outfit": "desaturated white suit with horned mask",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Medium shot in nighttime bullfighting arena, old honey badger matador in a white suit and horned mask calmly lifting a vivid pure crimson red cloth (#c0272d) with wooden gate behind him. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated white suit with horned mask, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. relaxed composed upright posture, slight head tilt, calm flat hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s04",
+      "scene": "matador_vs_bull_stance",
+      "scene_type": "bullring_night",
+      "target_file": "matador_vs_bull_stance.png",
+      "emotion": "neutral",
+      "characters": [
+        "matador",
+        "bull"
+      ],
+      "outfit": "desaturated white suit with horned mask",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Low angle confrontation inside the nighttime bullfighting arena, small composed white-suited honey badger matador waving a vivid crimson red cape (#c0272d) across from a towering black bull with pale white horns. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated white suit with horned mask, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. upright straight posture, standard horizontal oval hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s05",
+      "scene": "bull_red_eyes_charge",
+      "scene_type": "bullring_night",
+      "target_file": "bull_red_eyes_charge.png",
+      "emotion": "angry",
+      "characters": [
+        "bull"
+      ],
+      "outfit": "black bull with sharp white horns",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Close-up front shot of a massive black bull with sharp pale white horns lowering its head in the dark nighttime bullring, intense glowing pure crimson red eyes (#c0272d). 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s08",
+      "scene": "lab_two_groups",
+      "scene_type": "lab_office",
+      "target_file": "lab_two_groups.png",
+      "emotion": "angry",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Split minimalist cold slate room showing two grey-hoodied honey badger figures: left calmly reading a plain grey book, right hunched at a desk clenching fists with a single tiny crimson red anger thread (#c0272d) overhead. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head slightly lowered forward, shoulders tensed, black hollow eyes narrowed and slanted sharply downward toward the center. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s09",
+      "scene": "lab_20min_control",
+      "scene_type": "lab_office",
+      "target_file": "lab_20min_control.png",
+      "emotion": "confused",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Medium shot in cold slate lab room, honey badger protagonist in a desaturated grey hoodie gripping the edge of a plain desk with tense hunched shoulders, minimalist dim flat lighting. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head tilted clearly to the right, one shoulder slightly shrugged, asymmetrical hollow black eyes with one slightly narrower than the other. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s10",
+      "scene": "lab_aggression_24",
+      "scene_type": "lab_office",
+      "target_file": "lab_aggression_24.png",
+      "emotion": "neutral",
+      "characters": [
+        "psychologist",
+        "protagonist"
+      ],
+      "outfit": "desaturated white lab coat",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Cold slate office interior, white-coated honey badger psychologist looking calmly at a blank grey clipboard with a single pure crimson red dot mark (#c0272d), honey badger protagonist in grey hoodie tense in background. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated white lab coat, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. upright straight posture, standard horizontal oval hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s11",
+      "scene": "lab_reason_destroyed",
+      "scene_type": "indoor_room",
+      "target_file": "lab_reason_destroyed.png",
+      "emotion": "angry",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Quiet minimalist dark slate indoor room, close-up of honey badger protagonist in a desaturated grey hoodie looking down at his reflection in a dark cracked mirror pane, dim flat lighting. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head slightly lowered forward, shoulders tensed, black hollow eyes narrowed and slanted sharply downward toward the center. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s12",
+      "scene": "steppe_bat_bite",
+      "scene_type": "night_steppe",
+      "target_file": "steppe_bat_bite.png",
+      "emotion": "surprised",
+      "characters": [
+        "wild_horse",
+        "bat"
+      ],
+      "outfit": "pale ash-grey wild horse with dark mane",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Vast dark nighttime steppe grassland under slate sky (#1b2430), a lean ash-grey wild horse with dark mane standing still while a small dark bat flies past a tiny pure crimson red bite dot (#c0272d) on the horse's shoulder. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s13",
+      "scene": "steppe_horse_angry",
+      "scene_type": "night_steppe",
+      "target_file": "steppe_horse_angry.png",
+      "emotion": "angry",
+      "characters": [
+        "wild_horse"
+      ],
+      "outfit": "pale ash-grey wild horse with dark mane",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Side close-up of the ash-grey wild horse with dark flowing mane rearing angrily in the dark slate nighttime steppe, tiny glowing crimson red eye (#c0272d) and small red dot wound on shoulder. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s14",
+      "scene": "steppe_horse_collapse",
+      "scene_type": "night_steppe",
+      "target_file": "steppe_horse_collapse.png",
+      "emotion": "sad",
+      "characters": [
+        "wild_horse"
+      ],
+      "outfit": "pale ash-grey wild horse with dark mane",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Wide melancholic flat shot of the exhausted pale ash-grey wild horse collapsed on the vast dark slate grassland steppe under dim overcast night sky (#1b2430). 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s15",
+      "scene": "horse_vs_bat_contrast",
+      "scene_type": "night_steppe",
+      "target_file": "horse_vs_bat_contrast.png",
+      "emotion": "neutral",
+      "characters": [
+        "wild_horse",
+        "bat"
+      ],
+      "outfit": "pale ash-grey wild horse and small dark bat",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Minimalist wide contrast shot: on the dark steppe ground lies the motionless ash-grey wild horse far below, while a tiny indifferent black bat flies silently in the upper slate sky (#1b2430). 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s16",
+      "scene": "wild_horse_definition",
+      "scene_type": "night_steppe",
+      "target_file": "wild_horse_definition.png",
+      "emotion": "neutral",
+      "characters": [
+        "wild_horse"
+      ],
+      "outfit": "pale ash-grey wild horse silhouette",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Poetic wide still composition of the pale ash-grey wild horse standing alone silhouetted against a quiet dark slate horizon (#1b2430). 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood. Pure crimson red (#c0272d) is the ONLY high-saturation accent color. 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s17",
+      "scene": "room_bad_decision",
+      "scene_type": "indoor_room",
+      "target_file": "room_bad_decision.png",
+      "emotion": "angry",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Honey badger protagonist in a desaturated grey hoodie sitting inside a dim slate-grey room (#2a3442 wall), staring down at a tabletop where a single pure crimson red thread (#c0272d) pulls a fallen chess piece. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head slightly lowered forward, shoulders tensed, black hollow eyes narrowed and slanted sharply downward toward the center. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s18",
+      "scene": "room_sunk_cost",
+      "scene_type": "indoor_room",
+      "target_file": "room_sunk_cost.png",
+      "emotion": "sad",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Minimalist cold slate room, honey badger protagonist in a grey hoodie sitting with his wrists loosely wrapped in a vivid pure crimson red rope (#c0272d) stretching backward into the dark background. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head bowed slightly, shoulders visibly slumped downward, black hollow eyes drooping downward at the outer corners. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s19",
+      "scene": "room_stop_loss",
+      "scene_type": "indoor_room",
+      "target_file": "room_stop_loss.png",
+      "emotion": "sad",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Back-three-quarter shot of honey badger protagonist in a grey hoodie standing before a closed dark door in a cold slate indoor room (#2a3442), thin crimson red thread (#c0272d) resting on the floor. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head bowed slightly, shoulders visibly slumped downward, black hollow eyes drooping downward at the outer corners. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s20",
+      "scene": "room_stranger_mockery",
+      "scene_type": "indoor_room",
+      "target_file": "room_stranger_mockery.png",
+      "emotion": "angry",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Honey badger protagonist in a grey hoodie sitting alone at the edge of a minimalist bed in a dark slate room (#1b2430), staring at a dim blank phone screen under a muted wall clock. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head slightly lowered forward, shoulders tensed, black hollow eyes narrowed and slanted sharply downward toward the center. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s21",
+      "scene": "room_past_person",
+      "scene_type": "indoor_room",
+      "target_file": "room_past_person.png",
+      "emotion": "sad",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Cold slate room interior, honey badger protagonist in a grey hoodie sitting still while a faint empty doorway stands open with a distant faded silhouette walking away in the dark hallway. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head bowed slightly, shoulders visibly slumped downward, black hollow eyes drooping downward at the outer corners. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s22",
+      "scene": "provoker_intro",
+      "scene_type": "indoor_room",
+      "target_file": "provoker_intro.png",
+      "emotion": "smug",
+      "characters": [
+        "provoker"
+      ],
+      "outfit": "desaturated white suit with a vivid pure crimson red pocket square (#c0272d)",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Medium portrait of the honey badger provoker wearing a crisp desaturated white suit with a vivid pure crimson red pocket square (#c0272d), standing calmly against a flat slate wall (#2a3442). Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated white suit with a vivid pure crimson red pocket square (#c0272d), pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. relaxed composed upright posture, slight head tilt, calm flat hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s23",
+      "scene": "provoker_smug_1",
+      "scene_type": "indoor_room",
+      "target_file": "provoker_smug_1.png",
+      "emotion": "angry",
+      "characters": [
+        "protagonist",
+        "provoker"
+      ],
+      "outfit": "grey hoodie facing white suit with red pocket square",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Side-by-side confrontation against a dark slate wall (#2a3442), tense grey-hoodied honey badger protagonist leaning forward on the left facing the relaxed white-suited provoker with crimson red pocket square (#c0272d) on the right. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing grey hoodie facing white suit with red pocket square, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head slightly lowered forward, shoulders tensed, black hollow eyes narrowed and slanted sharply downward toward the center. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s24",
+      "scene": "provoker_smug_2",
+      "scene_type": "indoor_room",
+      "target_file": "provoker_smug_2.png",
+      "emotion": "smug",
+      "characters": [
+        "provoker"
+      ],
+      "outfit": "desaturated white suit with red pocket square",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Close-up of the calm white-suited honey badger provoker neatly adjusting a vivid crimson red pocket square (#c0272d) on his chest pocket against dark slate background (#1b2430). Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated white suit with red pocket square, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. relaxed composed upright posture, slight head tilt, calm flat hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s25",
+      "scene": "provoker_control_strings",
+      "scene_type": "indoor_room",
+      "target_file": "provoker_control_strings.png",
+      "emotion": "smug",
+      "characters": [
+        "provoker",
+        "protagonist"
+      ],
+      "outfit": "white suit with red pocket square behind grey hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Symbolic dark slate scene (#1b2430): tall calm silhouette of the white-suited honey badger provoker with red pocket square holding thin pure crimson red strings (#c0272d) softly tethered to the shoulders of the smaller grey-hoodied honey badger protagonist below. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing white suit with red pocket square behind grey hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. relaxed composed upright posture, slight head tilt, calm flat hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s26",
+      "scene": "bullring_reflection",
+      "scene_type": "bullring_night",
+      "target_file": "bullring_reflection.png",
+      "emotion": "confused",
+      "characters": [
+        "protagonist",
+        "bull"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Wide nighttime bullfighting arena with wooden fence and tiered slate bleachers, honey badger protagonist in a grey hoodie standing quietly facing a still black bull with pale white horns. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. head tilted clearly to the right, one shoulder slightly shrugged, asymmetrical hollow black eyes with one slightly narrower than the other. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s27",
+      "scene": "matador_drop_cloth",
+      "scene_type": "bullring_night",
+      "target_file": "matador_drop_cloth.png",
+      "emotion": "neutral",
+      "characters": [
+        "matador"
+      ],
+      "outfit": "desaturated white suit with horned mask",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Poetic mirror shot in nighttime bullfighting arena, old honey badger matador in a white suit and horned mask calmly releasing his grip so the vivid pure crimson red cloth (#c0272d) drops gently toward the dark ground. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated white suit with horned mask, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. upright straight posture, standard horizontal oval hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s28",
+      "scene": "protagonist_let_go",
+      "scene_type": "bullring_night",
+      "target_file": "protagonist_let_go.png",
+      "emotion": "neutral",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Quiet shot in nighttime bullring, honey badger protagonist in a grey hoodie calmly turning away toward the wooden gate door while leaving the vivid crimson red cloth (#c0272d) flat on the ground behind him. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. upright straight posture, standard horizontal oval hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s29",
+      "scene": "steppe_still_horizon",
+      "scene_type": "night_steppe",
+      "target_file": "steppe_still_horizon.png",
+      "emotion": "neutral",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Empty quiet nighttime slate steppe horizon (#1b2430) with distant calm silhouette of a honey badger protagonist in a grey hoodie standing peacefully, no red objects. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. upright straight posture, standard horizontal oval hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s30",
+      "scene": "ending_red_headline",
+      "scene_type": "indoor_room",
+      "target_file": "ending_red_headline.png",
+      "emotion": "neutral",
+      "characters": [],
+      "outfit": "muted dark charcoal utility jacket with two chest flap pockets over a dark charcoal t-shirt and dark slate grey trousers",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Empty Minimalist dim empty dark slate wall (#1b2430 / #2a3442) with one tiny pure crimson red drop mark (#c0272d) resting quietly near the center viewed straight-on, no characters, flat cold slate walls (#2a3442) and deep slate background (#1b2430), dim flat overcast lighting, 2D flat digital illustration webtoon style, clean dark ink outlines, low-saturation cool palette, subtle minimal cel shading, NO text, NO watermark --ar 16:9",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    },
+    {
+      "id": "s31",
+      "scene": "ending_blue_headline",
+      "scene_type": "night_steppe",
+      "target_file": "ending_blue_headline.png",
+      "emotion": "neutral",
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "anchor_refs": [
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_9x16.jpg",
+        "E:\\Workbuddy Workspace\\2026-12-20-19-56-50\\honey-badger-studio\\refs\\honey_badger_emotions_2x3.jpg"
+      ],
+      "prompt": "Quiet minimalist dark slate night sky horizon (#1b2430) with the honey badger protagonist in a grey hoodie looking calmly forward into the open distance. Featuring the exact same eerie minimalist anthropomorphic honey badger character (same build, never changing gender): compact stocky build with very small low rounded ears set close to the sides of the head, iconic two-tone pale grey and dusty taupe dorsal mantle across the crown and outer shoulders sharply separated from dark charcoal-black neck fur, wearing desaturated grey pullover hoodie, pale greyish hands with blunt slightly dark claws. Completely blank, smooth, flat, featureless pale grey face with ONLY two solid black hollow eyes (strictly no snout, no muzzle, no nose, no mouth, no eyebrows, no pupils), conveying emotion purely through hollow eye shape, head tilt, and shoulder posture. upright straight posture, standard horizontal oval hollow black eyes. 2D digital webtoon illustration, clean dark ink outlines, muted desaturated cool color palette (dark slate blue, charcoal, dusty taupe, pale grey), soft subtle cel shading, dim flat lighting, eerie minimalist mood, 16:9 widescreen composition, NO text, NO labels, NO watermark, NO charts, NO UI.",
+      "negative_prompt": "snout, muzzle, whiskers, fangs, animal nose, nose, mouth, lips, eyebrows, pupils, sclera, gender swap, feminine eyelashes, human face, human character, human skin, realistic, 3D render, anime sparkles, vibrant colors, neon, warm sunlight, dramatic shadows, rim lighting, cinematic lens flare, dust particles, floating debris, paper scraps, heavy vignette, motion blur, camera shake, messy sketch lines, text, Chinese characters, English words, numbers, labels, watermark, cat logo, browser UI, progress bar, data chart, infographic"
+    }
+  ]
+}

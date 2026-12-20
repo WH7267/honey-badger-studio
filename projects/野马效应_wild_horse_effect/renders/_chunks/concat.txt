@@ -1,0 +1,4 @@
+file 'E:/Workbuddy Workspace/2026-12-20-19-56-50/honey-badger-studio/projects/野马效应_wild_horse_effect/renders/_chunks/chunk_00.mp4'
+file 'E:/Workbuddy Workspace/2026-12-20-19-56-50/honey-badger-studio/projects/野马效应_wild_horse_effect/renders/_chunks/chunk_01.mp4'
+file 'E:/Workbuddy Workspace/2026-12-20-19-56-50/honey-badger-studio/projects/野马效应_wild_horse_effect/renders/_chunks/chunk_02.mp4'
+file 'E:/Workbuddy Workspace/2026-12-20-19-56-50/honey-badger-studio/projects/野马效应_wild_horse_effect/renders/_chunks/chunk_03.mp4'

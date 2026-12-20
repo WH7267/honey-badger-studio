@@ -1,0 +1,1279 @@
+{
+  "title_zh": "野马效应",
+  "title_en": "WILD HORSE EFFECT",
+  "title_tagline": "你的情绪，不该成为他人的武器",
+  "cover_scene": "bullring_open",
+  "style_preset": "wild_horse_flat_slate",
+  "duration_target_sec": 96,
+  "bpm": 0,
+  "beat_snap": false,
+  "export_dir": "F:\\完整影片-CH",
+  "chapters": [
+    {
+      "index": 1,
+      "name": "引言",
+      "start_sec": 0,
+      "end_sec": 19
+    },
+    {
+      "index": 2,
+      "name": "实验",
+      "start_sec": 19,
+      "end_sec": 34
+    },
+    {
+      "index": 3,
+      "name": "寓言",
+      "start_sec": 34,
+      "end_sec": 79
+    },
+    {
+      "index": 4,
+      "name": "启示",
+      "start_sec": 79,
+      "end_sec": 96
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": 1,
+      "scene": "bullring_open",
+      "scene_type": "bullring_night",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "如果让你杀死一头比你强壮十倍的公牛",
+      "zh": "如果让你杀死一头比你强壮十倍的公牛",
+      "keywords": [
+        {
+          "text": "强壮十倍",
+          "color": "gold"
+        },
+        {
+          "text": "公牛",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "bull",
+        "matador"
+      ],
+      "outfit": "desaturated white suit with a horned mask and a vivid crimson red cloth (#c0272d)",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": -0.04,
+        "x1": 0.04,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "eye_glow_red",
+        "at": 0.35,
+        "left_eye": [
+          0.35,
+          0.44
+        ],
+        "right_eye": [
+          0.39,
+          0.44
+        ]
+      },
+      "wireframe_note": "夜间斗牛场远景横移：黑公牛白角对峙老斗牛士，红眼微亮。",
+      "prompt_params": {
+        "scene_action_and_location": "Wide nighttime circular bullfighting arena with tiered dark slate stone bleachers and weathered wooden barrier fences, a massive black bull with sharp white horns facing a lone old honey badger matador holding a vivid pure crimson red cloth (#c0272d)"
+      }
+    },
+    {
+      "id": "s02",
+      "chapter": 1,
+      "scene": "sword_vs_red_cloth",
+      "scene_type": "bullring_night",
+      "duration_sec": 1.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "你会选择一把锋利的剑，还是一块红布？",
+      "keywords": [
+        {
+          "text": "红布",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "matador"
+      ],
+      "outfit": "desaturated white suit with horned mask",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "画面左右对比道具：冷灰铁剑 vs 唯一高饱和正红布块。",
+      "prompt_params": {
+        "scene_action_and_location": "Minimalist bullring dirt ground in dim flat lighting showing a desaturated cool grey sharp sword on the left side and a folded vivid pure crimson red cloth (#c0272d) on the right side"
+      }
+    },
+    {
+      "id": "s03",
+      "chapter": 1,
+      "scene": "matador_pick_cloth",
+      "scene_type": "bullring_night",
+      "duration_sec": 2.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "老斗牛士笑着拿起了红布",
+      "keywords": [
+        {
+          "text": "红布",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "matador"
+      ],
+      "outfit": "desaturated white suit with horned mask",
+      "emotion": "smug",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.08,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.02,
+        "y1": -0.02
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "老斗牛士半身定格微推，手拎正红布块，空白脸纯黑空洞眼。",
+      "prompt_params": {
+        "scene_action_and_location": "Medium shot in nighttime bullfighting arena, old honey badger matador in a white suit and horned mask calmly lifting a vivid pure crimson red cloth (#c0272d) with wooden gate behind him"
+      }
+    },
+    {
+      "id": "s04",
+      "chapter": 1,
+      "scene": "matador_vs_bull_stance",
+      "scene_type": "bullring_night",
+      "duration_sec": 6.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "他从来不需要比公牛更强大",
+      "keywords": [
+        {
+          "text": "更强大",
+          "color": "gold"
+        }
+      ],
+      "characters": [
+        "matador",
+        "bull"
+      ],
+      "outfit": "desaturated white suit with horned mask",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.09,
+        "x0": -0.03,
+        "x1": 0.03,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "斗牛士稳立、黑公牛低头蓄力，慢推拉出体量反差。",
+      "prompt_params": {
+        "scene_action_and_location": "Low angle confrontation inside the nighttime bullfighting arena, small composed white-suited honey badger matador waving a vivid crimson red cape (#c0272d) across from a towering black bull with pale white horns"
+      }
+    },
+    {
+      "id": "s05",
+      "chapter": 1,
+      "scene": "bull_red_eyes_charge",
+      "scene_type": "bullring_night",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "只需用失控的愤怒，让公牛完成自我毁灭。",
+      "zh": "只需用失控的愤怒，让公牛完成自我毁灭。",
+      "keywords": [
+        {
+          "text": "失控的愤怒",
+          "color": "red"
+        },
+        {
+          "text": "自我毁灭",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "bull"
+      ],
+      "outfit": "black bull with sharp white horns",
+      "emotion": "angry",
+      "ken_burns": {
+        "z0": 1.02,
+        "z1": 1.1,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": -0.02
+      },
+      "canvas_fx": {
+        "type": "eye_glow_red",
+        "at": 0.15,
+        "left_eye": [
+          0.46,
+          0.43
+        ],
+        "right_eye": [
+          0.54,
+          0.43
+        ]
+      },
+      "wireframe_note": "黑公牛正面特写慢推，双目正红发光。",
+      "prompt_params": {
+        "scene_action_and_location": "Close-up front shot of a massive black bull with sharp pale white horns lowering its head in the dark nighttime bullring, intense glowing pure crimson red eyes (#c0272d)"
+      }
+    },
+    {
+      "id": "s06",
+      "chapter": 1,
+      "scene": "title_card",
+      "is_title_card": true,
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "center",
+      "headline": "",
+      "zh": "野马效应",
+      "tagline": "你的情绪，不该成为他人的武器",
+      "keywords": [],
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.03,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "title_card"
+      },
+      "wireframe_note": "0:15 片头片名卡：金色粗衬线“野马效应”暖金光晕 + 宽字距 WILD HORSE EFFECT + 副标语。"
+    },
+    {
+      "id": "s07",
+      "chapter": 2,
+      "scene": "lab_denson_intro",
+      "scene_type": "lab_office",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "2011年，心理学家丹森进行了一项挑衅实验",
+      "keywords": [
+        {
+          "text": "2011年",
+          "color": "gold"
+        },
+        {
+          "text": "挑衅实验",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "psychologist",
+        "protagonist"
+      ],
+      "outfit": "desaturated white lab coat holding a plain clipboard",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": -0.04,
+        "x1": 0.04,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "冷灰实验室横移：白大褂心理学家与灰卫衣主角隔桌对坐。",
+      "prompt_params": {
+        "scene_action_and_location": "Cold slate-grey minimalist psychology lab (#2a3442 wall, #1b2430 background), honey badger psychologist in a white lab coat holding a clipboard standing beside a seated honey badger protagonist in a desaturated grey hoodie"
+      }
+    },
+    {
+      "id": "s08",
+      "chapter": 2,
+      "scene": "lab_two_groups",
+      "scene_type": "lab_office",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "一组转移注意力，一组反复回想受到的冒犯",
+      "keywords": [
+        {
+          "text": "反复回想",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "angry",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "左右双空间分屏插画：左侧平静读书，右侧抱头闷想（微红点缀）。",
+      "prompt_params": {
+        "scene_action_and_location": "Split minimalist cold slate room showing two grey-hoodied honey badger figures: left calmly reading a plain grey book, right hunched at a desk clenching fists with a single tiny crimson red anger thread (#c0272d) overhead"
+      }
+    },
+    {
+      "id": "s09",
+      "chapter": 2,
+      "scene": "lab_20min_control",
+      "scene_type": "lab_office",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "仅仅20分钟，后者的自控力就表现得更差",
+      "keywords": [
+        {
+          "text": "20分钟",
+          "color": "gold"
+        },
+        {
+          "text": "自控力",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "confused",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.08,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": -0.02
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "scene_overlay": {
+        "type": "timer",
+        "text": "00:04",
+        "color": "gold",
+        "x": 0.5,
+        "y": 0.24
+      },
+      "wireframe_note": "画面内叠加金色计时 00:04，主角在冷灰桌前烦躁低头。",
+      "prompt_params": {
+        "scene_action_and_location": "Medium shot in cold slate lab room, honey badger protagonist in a desaturated grey hoodie gripping the edge of a plain desk with tense hunched shoulders, minimalist dim flat lighting"
+      }
+    },
+    {
+      "id": "s10",
+      "chapter": 2,
+      "scene": "lab_aggression_24",
+      "scene_type": "lab_office",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "攻击性评分比前者高出约24%",
+      "keywords": [
+        {
+          "text": "24%",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "psychologist",
+        "protagonist"
+      ],
+      "outfit": "desaturated white lab coat",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.06,
+        "z1": 1.0,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "冷灰办公室缓拉：心理学家记录板上一点正红记号（无数据图表）。",
+      "prompt_params": {
+        "scene_action_and_location": "Cold slate office interior, white-coated honey badger psychologist looking calmly at a blank grey clipboard with a single pure crimson red dot mark (#c0272d), honey badger protagonist in grey hoodie tense in background"
+      }
+    },
+    {
+      "id": "s11",
+      "chapter": 2,
+      "scene": "lab_reason_destroyed",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "愤怒最先摧毁的，不是你的敌人，而是你的理智",
+      "zh": "愤怒最先摧毁的，不是你的敌人，而是你的理智",
+      "keywords": [
+        {
+          "text": "愤怒",
+          "color": "red"
+        },
+        {
+          "text": "理智",
+          "color": "gold"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "angry",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "情绪特写极慢推近：主角空白脸倒影裂开一道细线。",
+      "prompt_params": {
+        "scene_action_and_location": "Quiet minimalist dark slate indoor room, close-up of honey badger protagonist in a desaturated grey hoodie looking down at his reflection in a dark cracked mirror pane, dim flat lighting"
+      }
+    },
+    {
+      "id": "s12",
+      "chapter": 3,
+      "scene": "steppe_bat_bite",
+      "scene_type": "night_steppe",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "寓言中，蝙蝠咬了野马一个小伤口",
+      "keywords": [
+        {
+          "text": "小伤口",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "wild_horse",
+        "bat"
+      ],
+      "outfit": "pale ash-grey wild horse with dark mane",
+      "emotion": "surprised",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.08,
+        "x0": -0.05,
+        "x1": 0.05,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "暗夜草原横移：灰白野马肩侧一点正红伤口，黑蝙蝠掠过。",
+      "prompt_params": {
+        "scene_action_and_location": "Vast dark nighttime steppe grassland under slate sky (#1b2430), a lean ash-grey wild horse with dark mane standing still while a small dark bat flies past a tiny pure crimson red bite dot (#c0272d) on the horse's shoulder"
+      }
+    },
+    {
+      "id": "s13",
+      "chapter": 3,
+      "scene": "steppe_horse_angry",
+      "scene_type": "night_steppe",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "野马却越想越气",
+      "keywords": [
+        {
+          "text": "越想越气",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "wild_horse"
+      ],
+      "outfit": "pale ash-grey wild horse with dark mane",
+      "emotion": "angry",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "eye_glow_red",
+        "at": 0.3,
+        "left_eye": [
+          0.48,
+          0.42
+        ],
+        "right_eye": [
+          0.52,
+          0.42
+        ]
+      },
+      "wireframe_note": "野马抬头嘶鸣剪影缓推，眼部泛出正红微光。",
+      "prompt_params": {
+        "scene_action_and_location": "Side close-up of the ash-grey wild horse with dark flowing mane rearing angrily in the dark slate nighttime steppe, tiny glowing crimson red eye (#c0272d) and small red dot wound on shoulder"
+      }
+    },
+    {
+      "id": "s14",
+      "chapter": 3,
+      "scene": "steppe_horse_collapse",
+      "scene_type": "night_steppe",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "带着愤怒狂奔，直到倒在荒野",
+      "keywords": [
+        {
+          "text": "倒在荒野",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "wild_horse"
+      ],
+      "outfit": "pale ash-grey wild horse with dark mane",
+      "emotion": "sad",
+      "ken_burns": {
+        "z0": 1.06,
+        "z1": 1.0,
+        "x0": 0.05,
+        "x1": -0.05,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "大场景缓拉：灰白野马倒卧空旷暗夜草原荒野。",
+      "prompt_params": {
+        "scene_action_and_location": "Wide melancholic flat shot of the exhausted pale ash-grey wild horse collapsed on the vast dark slate grassland steppe under dim overcast night sky (#1b2430)"
+      }
+    },
+    {
+      "id": "s15",
+      "chapter": 3,
+      "scene": "horse_vs_bat_contrast",
+      "scene_type": "night_steppe",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "一个耗尽了生命，另一个甚至不知道这是场冲突",
+      "zh": "一个耗尽了生命，另一个甚至不知道这是场冲突",
+      "keywords": [
+        {
+          "text": "耗尽了生命",
+          "color": "red"
+        },
+        {
+          "text": "冲突",
+          "color": "gold"
+        }
+      ],
+      "characters": [
+        "wild_horse",
+        "bat"
+      ],
+      "outfit": "pale ash-grey wild horse and small dark bat",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "地面倒下的野马与远处平静飞离的小蝙蝠同框静止消化。",
+      "prompt_params": {
+        "scene_action_and_location": "Minimalist wide contrast shot: on the dark steppe ground lies the motionless ash-grey wild horse far below, while a tiny indifferent black bat flies silently in the upper slate sky (#1b2430)"
+      }
+    },
+    {
+      "id": "s16",
+      "chapter": 3,
+      "scene": "wild_horse_definition",
+      "scene_type": "night_steppe",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "这就是野马效应",
+      "zh": "这就是野马效应",
+      "keywords": [
+        {
+          "text": "野马效应",
+          "color": "gold"
+        }
+      ],
+      "characters": [
+        "wild_horse"
+      ],
+      "outfit": "pale ash-grey wild horse silhouette",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "主题金句停顿定格 + 极轻推近。",
+      "prompt_params": {
+        "scene_action_and_location": "Poetic wide still composition of the pale ash-grey wild horse standing alone silhouetted against a quiet dark slate horizon (#1b2430)"
+      }
+    },
+    {
+      "id": "s17",
+      "chapter": 3,
+      "scene": "room_bad_decision",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "愤怒让人失去理智，做出错误决定",
+      "keywords": [
+        {
+          "text": "错误决定",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "angry",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "室内冷灰墙前，主角面前摆着被红绳牵扯的错误棋子。",
+      "prompt_params": {
+        "scene_action_and_location": "Honey badger protagonist in a desaturated grey hoodie sitting inside a dim slate-grey room (#2a3442 wall), staring down at a tabletop where a single pure crimson red thread (#c0272d) pulls a fallen chess piece"
+      }
+    },
+    {
+      "id": "s18",
+      "chapter": 3,
+      "scene": "room_sunk_cost",
+      "scene_type": "indoor_room",
+      "duration_sec": 6.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "付出代价越多，就越不甘心退出",
+      "keywords": [
+        {
+          "text": "代价",
+          "color": "gold"
+        },
+        {
+          "text": "不甘心退出",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "sad",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.09,
+        "x0": -0.02,
+        "x1": 0.02,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "主角手腕缠绕正红细绳缓推，另一端没入阴影。",
+      "prompt_params": {
+        "scene_action_and_location": "Minimalist cold slate room, honey badger protagonist in a grey hoodie sitting with his wrists loosely wrapped in a vivid pure crimson red rope (#c0272d) stretching backward into the dark background"
+      }
+    },
+    {
+      "id": "s19",
+      "chapter": 3,
+      "scene": "room_stop_loss",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "你把止损当认输，把自我毁灭当成坚持",
+      "zh": "你把止损当认输，把自我毁灭当成坚持",
+      "keywords": [
+        {
+          "text": "止损",
+          "color": "blue"
+        },
+        {
+          "text": "自我毁灭",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "sad",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "主角独自面向暗墙静立，顶部金句留白。",
+      "prompt_params": {
+        "scene_action_and_location": "Back-three-quarter shot of honey badger protagonist in a grey hoodie standing before a closed dark door in a cold slate indoor room (#2a3442), thin crimson red thread (#c0272d) resting on the floor"
+      }
+    },
+    {
+      "id": "s20",
+      "chapter": 3,
+      "scene": "room_stranger_mockery",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "陌生人一句嘲讽，你几个小时生闷气",
+      "keywords": [
+        {
+          "text": "嘲讽",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "angry",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "深夜房间坐床边盯着暗屏手机，墙钟静默。",
+      "prompt_params": {
+        "scene_action_and_location": "Honey badger protagonist in a grey hoodie sitting alone at the edge of a minimalist bed in a dark slate room (#1b2430), staring at a dim blank phone screen under a muted wall clock"
+      }
+    },
+    {
+      "id": "s21",
+      "chapter": 3,
+      "scene": "room_past_person",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "早已退出你生活的人，却依然消耗着你的人生",
+      "keywords": [
+        {
+          "text": "消耗",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "sad",
+      "ken_burns": {
+        "z0": 1.06,
+        "z1": 1.0,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "门外渐远剪影与室内静坐主角缓缓拉开。",
+      "prompt_params": {
+        "scene_action_and_location": "Cold slate room interior, honey badger protagonist in a grey hoodie sitting still while a faint empty doorway stands open with a distant faded silhouette walking away in the dark hallway"
+      }
+    },
+    {
+      "id": "s22",
+      "chapter": 3,
+      "scene": "provoker_intro",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "而对于那些故意激怒你的人",
+      "keywords": [
+        {
+          "text": "故意激怒",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "provoker"
+      ],
+      "outfit": "desaturated white suit with a vivid pure crimson red pocket square (#c0272d)",
+      "emotion": "smug",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.08,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "白西装红方巾“激怒者”正面缓推，空白脸纯黑空洞眼。",
+      "prompt_params": {
+        "scene_action_and_location": "Medium portrait of the honey badger provoker wearing a crisp desaturated white suit with a vivid pure crimson red pocket square (#c0272d), standing calmly against a flat slate wall (#2a3442)"
+      }
+    },
+    {
+      "id": "s23",
+      "chapter": 3,
+      "scene": "provoker_smug_1",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "你越愤怒，他越得意",
+      "keywords": [
+        {
+          "text": "愤怒",
+          "color": "red"
+        },
+        {
+          "text": "得意",
+          "color": "gold"
+        }
+      ],
+      "characters": [
+        "protagonist",
+        "provoker"
+      ],
+      "outfit": "grey hoodie facing white suit with red pocket square",
+      "emotion": "angry",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": -0.02,
+        "x1": 0.02,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "双人对峙构图：左侧灰卫衣紧绷，右侧白西装红方巾从容。",
+      "prompt_params": {
+        "scene_action_and_location": "Side-by-side confrontation against a dark slate wall (#2a3442), tense grey-hoodied honey badger protagonist leaning forward on the left facing the relaxed white-suited provoker with crimson red pocket square (#c0272d) on the right"
+      }
+    },
+    {
+      "id": "s24",
+      "chapter": 3,
+      "scene": "provoker_smug_2",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "你越失控，他越从容",
+      "keywords": [
+        {
+          "text": "失控",
+          "color": "red"
+        },
+        {
+          "text": "从容",
+          "color": "blue"
+        }
+      ],
+      "characters": [
+        "provoker"
+      ],
+      "outfit": "desaturated white suit with red pocket square",
+      "emotion": "smug",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "白西装激怒者轻抚红方巾缓推。",
+      "prompt_params": {
+        "scene_action_and_location": "Close-up of the calm white-suited honey badger provoker neatly adjusting a vivid crimson red pocket square (#c0272d) on his chest pocket against dark slate background (#1b2430)"
+      }
+    },
+    {
+      "id": "s25",
+      "chapter": 3,
+      "scene": "provoker_control_strings",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "你越想战胜他，他就越容易控制你",
+      "zh": "你越想战胜他，他就越容易控制你",
+      "keywords": [
+        {
+          "text": "控制你",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "provoker",
+        "protagonist"
+      ],
+      "outfit": "white suit with red pocket square behind grey hoodie",
+      "emotion": "smug",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "激怒者指尖垂下细正红丝线连向灰卫衣主角双肩。",
+      "prompt_params": {
+        "scene_action_and_location": "Symbolic dark slate scene (#1b2430): tall calm silhouette of the white-suited honey badger provoker with red pocket square holding thin pure crimson red strings (#c0272d) softly tethered to the shoulders of the smaller grey-hoodied honey badger protagonist below"
+      }
+    },
+    {
+      "id": "s26",
+      "chapter": 4,
+      "scene": "bullring_reflection",
+      "scene_type": "bullring_night",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "有没有什么样的公牛，你无法战胜？",
+      "keywords": [
+        {
+          "text": "无法战胜",
+          "color": "gold"
+        }
+      ],
+      "characters": [
+        "protagonist",
+        "bull"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "confused",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": -0.04,
+        "x1": 0.04,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "回到夜间斗牛场，灰卫衣主角独自面对沉默的黑公牛。",
+      "prompt_params": {
+        "scene_action_and_location": "Wide nighttime bullfighting arena with wooden fence and tiered slate bleachers, honey badger protagonist in a grey hoodie standing quietly facing a still black bull with pale white horns"
+      }
+    },
+    {
+      "id": "s27",
+      "chapter": 4,
+      "scene": "matador_drop_cloth",
+      "scene_type": "bullring_night",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "斗牛士笑着放下了红布",
+      "keywords": [
+        {
+          "text": "放下了红布",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "matador"
+      ],
+      "outfit": "desaturated white suit with horned mask",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.07,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.02
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "与开场首尾呼应：老斗牛士松手，正红布块缓缓落向地面。",
+      "prompt_params": {
+        "scene_action_and_location": "Poetic mirror shot in nighttime bullfighting arena, old honey badger matador in a white suit and horned mask calmly releasing his grip so the vivid pure crimson red cloth (#c0272d) drops gently toward the dark ground"
+      }
+    },
+    {
+      "id": "s28",
+      "chapter": 4,
+      "scene": "protagonist_let_go",
+      "scene_type": "bullring_night",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "不再为了过去的伤口，制造新的伤口",
+      "keywords": [
+        {
+          "text": "新的伤口",
+          "color": "red"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.06,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "灰卫衣主角转身迈步走向木门，把红布留在身后。",
+      "prompt_params": {
+        "scene_action_and_location": "Quiet shot in nighttime bullring, honey badger protagonist in a grey hoodie calmly turning away toward the wooden gate door while leaving the vivid crimson red cloth (#c0272d) flat on the ground behind him"
+      }
+    },
+    {
+      "id": "s29",
+      "chapter": 4,
+      "scene": "steppe_still_horizon",
+      "scene_type": "night_steppe",
+      "duration_sec": 2.0,
+      "gap": 0.0,
+      "position": "bottom",
+      "headline": "",
+      "zh": "我便失去了对它的控制",
+      "keywords": [
+        {
+          "text": "控制",
+          "color": "gold"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.05,
+        "z1": 1.0,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "暗夜草原空镜缓拉，红布彻底消失。",
+      "prompt_params": {
+        "scene_action_and_location": "Empty quiet nighttime slate steppe horizon (#1b2430) with distant calm silhouette of a honey badger protagonist in a grey hoodie standing peacefully, no red objects"
+      }
+    },
+    {
+      "id": "s30",
+      "chapter": 4,
+      "scene": "ending_red_headline",
+      "scene_type": "indoor_room",
+      "duration_sec": 3.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "有些伤害，发生一次，却能持续一生",
+      "zh": "有些伤害，发生一次，却能持续一生",
+      "sub_color": "red",
+      "keywords": [
+        {
+          "text": "有些伤害，发生一次，却能持续一生",
+          "color": "red"
+        }
+      ],
+      "characters": [],
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.04,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "1:29 全红顶部金句静止留白。",
+      "prompt_params": {
+        "scene_action_and_location": "Minimalist dim empty dark slate wall (#1b2430 / #2a3442) with one tiny pure crimson red drop mark (#c0272d) resting quietly near the center"
+      }
+    },
+    {
+      "id": "s31",
+      "chapter": 4,
+      "scene": "ending_blue_headline",
+      "scene_type": "night_steppe",
+      "duration_sec": 2.0,
+      "gap": 0.0,
+      "position": "top",
+      "headline": "别让他赢了你的过去，还赢了你的未来",
+      "zh": "别让他赢了你的过去，还赢了你的未来",
+      "sub_color": "blue",
+      "keywords": [
+        {
+          "text": "别让他赢了你的过去，还赢了你的未来",
+          "color": "blue"
+        }
+      ],
+      "characters": [
+        "protagonist"
+      ],
+      "outfit": "desaturated grey pullover hoodie",
+      "emotion": "neutral",
+      "ken_burns": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "none"
+      },
+      "wireframe_note": "1:32 淡蓝顶部金句收束，迎接片尾片名卡回扣。",
+      "prompt_params": {
+        "scene_action_and_location": "Quiet minimalist dark slate night sky horizon (#1b2430) with the honey badger protagonist in a grey hoodie looking calmly forward into the open distance"
+      }
+    },
+    {
+      "id": "s32",
+      "chapter": 4,
+      "scene": "outro_end",
+      "is_title_card": true,
+      "duration_sec": 2.0,
+      "gap": 0.0,
+      "position": "center",
+      "headline": "",
+      "zh": "野马效应",
+      "keywords": [],
+      "ken_burns": {
+        "z0": 1.03,
+        "z1": 1.0,
+        "x0": 0.0,
+        "x1": 0.0,
+        "y0": 0.0,
+        "y1": 0.0
+      },
+      "canvas_fx": {
+        "type": "title_card"
+      },
+      "wireframe_note": "1:34 片尾片名卡回扣：金色粗衬线“野马效应” + 宽字距 WILD HORSE EFFECT。"
+    }
+  ]
+}
