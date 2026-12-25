@@ -34,6 +34,11 @@ HONEY_BADGER_ROLES = {"protagonist", "matador", "psychologist", "provoker"}
 FORBIDDEN_PROMPT_PHRASES = [
     "gender swap",
     "feminine eyelashes",
+    "raccoon mask",
+    "panda mask",
+    "dark eye patches",
+    "brow ridge",
+    "frown lines",
     "mouth",
     "nose",
     "snout",
@@ -252,18 +257,22 @@ def export_image_dispatch_pack(ep_dir: Path, script_data: dict[str, Any]) -> dic
         prompt = build_scene_prompt(seg, spec)
         if not prompt:
             continue
+        char_id = str(seg.get("character_id") or "honey_badger").strip()
+        char_dir = STUDIO_ROOT / "refs" / "characters" / char_id
+        anchor_refs = [
+            str((char_dir / f"{char_id}_9x16.jpg").resolve()),
+            str((char_dir / f"{char_id}_emotions_2x3.jpg").resolve()),
+        ]
         missing_items.append({
             "id": seg.get("id"),
             "scene": scene,
             "scene_type": seg.get("scene_type", ""),
             "target_file": f"{scene}.png",
             "emotion": seg.get("emotion", "neutral"),
+            "character_id": char_id,
             "characters": seg.get("characters", []),
             "outfit": seg.get("outfit", spec.get("default_outfit", "")),
-            "anchor_refs": [
-                str((STUDIO_ROOT / "refs" / "honey_badger_9x16.jpg").resolve()),
-                str((STUDIO_ROOT / "refs" / "honey_badger_emotions_2x3.jpg").resolve()),
-            ],
+            "anchor_refs": anchor_refs,
             "prompt": prompt,
             "negative_prompt": spec.get("negative_prompt", ""),
         })
